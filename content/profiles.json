@@ -56,7 +56,7 @@
       {
         "label": "Design System",
         "value": "Blueprint",
-        "note": "v3.0 — July 2026"
+        "note": "v3.12.0 — July 2026"
       }
     ],
     "palette": [
@@ -221,7 +221,7 @@
         "heading": "Footer",
         "lines": [
           "Culterio.",
-          "Brand System v3.0 — July 2026",
+          "Brand System v3.12.0 — July 2026",
           "Parent Brand Profile · Blueprint"
         ]
       },
@@ -263,7 +263,7 @@
       },
       {
         "label": "Source",
-        "value": "a consuming app",
+        "value": "Vatra",
         "note": "Plus Jakarta Sans · dark canvas · cobalt + ember"
       },
       {
@@ -330,7 +330,7 @@
     "principles": [
       {
         "title": "The reference",
-        "body": "Vatra is where Blueprint is defined. When any Culterio surface is unsure how bold, how big, how dark — open a consuming app. It is the source of truth in pixels."
+        "body": "Vatra is where Blueprint is defined. When any Culterio surface is unsure how bold, how big, how dark — open Vatra. It is the source of truth in pixels."
       },
       {
         "title": "Warm, not cold",
@@ -351,9 +351,9 @@
       "lines": [
         "$ vatra",
         "› orchestrate ecosystem",
-        "  ● 10 produse · 99.4% uptime",
+        "  ● 10 products · 99.4% uptime",
         "  47k calls/d · queue 0",
-        "━ Bună ziua, John. ◆"
+        "━ Hello, John. ◆"
       ]
     },
     "logos": [],
@@ -362,7 +362,7 @@
         "heading": "Footer",
         "lines": [
           "Vatra",
-          "Brand System v3.0 — July 2026",
+          "Brand System v3.12.0 — July 2026",
           "Sub-brand Profile · Blueprint reference · under Culterio."
         ]
       },
@@ -486,7 +486,7 @@
       "lines": [
         "$ cuget recall \"brand system decision\"",
         "› searching 2 233 memories…",
-        "  ● hit · Blueprint v3.0 · 0.4s",
+        "  ● hit · Blueprint v3.12.0 · 0.4s",
         "  ● hit · accents reconciled · 0.4s",
         "━ 3 memories · it remembered ◆"
       ]
@@ -497,7 +497,7 @@
         "heading": "Footer",
         "lines": [
           "Cuget Pro",
-          "Brand System v3.0 — July 2026",
+          "Brand System v3.12.0 — July 2026",
           "Sub-brand Profile · Blueprint · under Culterio."
         ]
       },
@@ -605,14 +605,14 @@
         "family": "Inter",
         "weight": "400–700",
         "ratified": "2026-07-16 · v3.5",
-        "sample": "Parcele, agronomie, tratamente, APIA — date dense, citite calm. Inter poartă corpul textului în toată platforma."
+        "sample": "Parcels, agronomy, treatments, APIA — dense data, read calmly. Inter carries the body text throughout the platform."
       },
       {
         "role": "Data & Code",
         "label": "Data & Code — JetBrains Mono",
         "family": "JetBrains Mono",
         "sample": null,
-        "code": "const ferma = {\n  theme: \"light\", // the exception\n  accent: \"#2D5016\", // forest\n  warm: \"#D4A017\", // gold\n  parcele: 128,\n};"
+        "code": "const ferma = {\n  theme: \"light\", // the exception\n  accent: \"#2D5016\", // forest\n  warm: \"#D4A017\", // gold\n  parcels: 128,\n};"
       }
     ],
     "principles": [
@@ -656,7 +656,7 @@
       {
         "heading": "Logo — Emblem Lockup (ratified 2026-07-16)",
         "lines": [
-          "Emblema C-brazde vine din produs (splash, landing, favicon) — ratificată, nu inventată. Text: Manrope 800, −0.03em. Singurul sub-brand cu emblemă. Set complet: assets/logo/"
+          "The C-furrow emblem comes from the product (splash, landing, favicon) — ratified, not invented. Text: Manrope 800, −0.03em. The only sub-brand with an emblem. Full set: assets/logo/"
         ],
         "href": "assets/logo/index.html"
       },
@@ -668,27 +668,27 @@
         ],
         "rows": [
           [
-            "nesemănat",
+            "unsown",
             "#6B7280"
           ],
           [
-            "semănat",
+            "sown",
             "#D4A017"
           ],
           [
-            "în creștere",
+            "growing",
             "#22C55E"
           ],
           [
-            "înflorire",
+            "flowering",
             "#10B981"
           ],
           [
-            "recoltat",
+            "harvested",
             "#374151"
           ],
           [
-            "problemă",
+            "problem",
             "#BA1A1A"
           ]
         ]
@@ -730,7 +730,7 @@
         "heading": "Footer",
         "lines": [
           "Ferma",
-          "Brand System v3.6 — July 2026",
+          "Brand System v3.12.0 — July 2026",
           "Sub-brand Profile · Calm Precision (light) · under Culterio."
         ]
       },
@@ -875,7 +875,7 @@
         "heading": "Footer",
         "lines": [
           "Studio",
-          "Brand System v3.0 — July 2026",
+          "Brand System v3.12.0 — July 2026",
           "Sub-brand Profile · Blueprint · under Culterio."
         ]
       },
@@ -1044,7 +1044,7 @@
         "lines": [
           "John Adrian.",
           "Building tools for the land and the mind.",
-          "Brand System v3.0 — July 2026",
+          "Brand System v3.12.0 — July 2026",
           "Personal Brand Profile · under Culterio."
         ]
       },

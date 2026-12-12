@@ -3,7 +3,7 @@
     "n": 1,
     "slug": "01-brand-architecture",
     "title": "Brand Architecture",
-    "lead": "One design language from a consuming app. A parent and six sub-brands, each wearing the same skeleton and changing exactly one thing — its signature accent.",
+    "lead": "One design language across the ecosystem. A parent and six sub-brands, each wearing the same skeleton and changing exactly one thing — its signature accent.",
     "sections": [
       {
         "heading": "The One Idea",
@@ -593,7 +593,7 @@
       {
         "heading": "Retired in v3.0",
         "kind": "list",
-        "note": "Everything collapsed into the 2-font system:\nExceptions (sanctioned, §4 BRAND_RULES): John Adrian's site may use Geist for display as a personal flourish — Plus Jakarta Sans remains its body. Ferma uses Manrope (headings) + Inter (body) — the Calm Precision system ratified against a consuming app, 2026-07-16. Plus Jakarta Sans stays the ecosystem default.",
+        "note": "Everything collapsed into the 2-font system:\nExceptions (sanctioned, §4 BRAND_RULES): John Adrian's site may use Geist for display as a personal flourish — Plus Jakarta Sans remains its body. Ferma uses Manrope (headings) + Inter (body) — the Calm Precision system ratified against the Ferma product, 2026-07-16. Plus Jakarta Sans stays the ecosystem default.",
         "items": [
           {
             "title": "Syne",
