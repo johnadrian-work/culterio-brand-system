@@ -1,5 +1,7 @@
 # Culterio. Brand System
 
+![Culterio Brand System hub with a dark Blueprint theme and six color-coded brand identities](.github/assets/brand-system-hero.png)
+
 Unified brand system for the Culterio ecosystem + John Adrian personal brand.
 
 **v3.12.0 — Blueprint master.** One design language across everything, derived from the live `a consuming app`: Plus Jakarta Sans, dark canvas (`#0B1220`), bold/big/futuristic — each brand a single signature accent. Single source of truth = `BRAND_RULES.md`.
@@ -42,6 +44,8 @@ Proof it works: `build/preview.html` renders one component re-skinned across all
 Every brand wears the **same skeleton** — Plus Jakarta Sans, Blueprint structure, spacing, radius — and changes exactly **one thing: its signature accent.** No more six-brands-in-six-worlds sprawl.
 
 ## Brands
+
+![Brand cards for Culterio, Vatra, Cuget Pro, Ferma, Studio, and John Adrian, each with its signature accent and illustration](.github/assets/brand-cards.png)
 
 | Brand | Domain | Base | Signature accent | Style |
 |-------|--------|------|------------------|-------|
