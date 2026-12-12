@@ -1,0 +1,49 @@
+/* Culterio. Brand System — generated from tokens/ · v3.12.0
+   DO NOT EDIT — run: node build/build-css.mjs
+   Brand: Ferma */
+
+:root {
+  --brand-surface0: #FFFFFF;
+  --brand-surface1: #F9F9F6;
+  --brand-surface2: #F4F4F1;
+  --brand-surface3: #EEEEEB;
+  --brand-background: #F9F9F6;
+  --brand-foreground: #1A1C1B;
+  --brand-foreground-secondary: #424841;
+  --brand-foreground-muted: #5F665D;
+  --brand-foreground-inverse: #F9F9F6;
+  --brand-primary: #173B1E;
+  --brand-primary-hover: #2E5233;
+  --brand-accent: #2D5016;
+  --brand-accent-hover: #2E5233;
+  --brand-accent-soft: #E2F0E3;
+  --brand-accent-warm: #D4A017;
+  --brand-success: #10B981;
+  --brand-success-bg: #ECFDF5;
+  --brand-success-border: #A7F3D0;
+  --brand-error: #BA1A1A;
+  --brand-error-bg: #FEF2F2;
+  --brand-error-border: #FECACA;
+  --brand-warning: #F59E0B;
+  --brand-warning-ink: #8A6A0F;
+  --brand-warning-bg: #FFFBEB;
+  --brand-warning-border: #FDE68A;
+  --brand-on-amber: #173B1E;
+  --brand-info: #003758;
+  --brand-info-bg: #EFF6FF;
+  --brand-info-border: #BFDBFE;
+  --brand-monitoring: #79564B;
+  --brand-border: #E5E5E2;
+  --brand-border-hover: #D0D0CC;
+  --brand-border-active: #173B1E;
+  --brand-ring: #3D6B42;
+  --brand-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Manrope', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Inter', system-ui, sans-serif;
+  --brand-radius-sm: 4px;
+  --brand-radius-md: 6px;
+  --brand-radius-lg: 8px;
+  --brand-radius-xl: 12px;
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02 — Logo System | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio logo system — the wordmark, the period signature, clearspace, sizing, per-brand wordmarks, and misuse." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#5B9DFF;--ember:#F97316;--cobalt:#5B9DFF;--violet:#A78BFA;--green:#7FB985;
+      --ok:#10B981;--no:#EF4444;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:1000px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:52px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}.crumb-in .sep{color:var(--faint);}.crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:26px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{padding:72px 0 40px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    .h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:52ch;}
+    .lead b{color:var(--ink);}
+
+    .stage{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:56px 30px;display:flex;align-items:center;justify-content:center;}
+    .mark{font-weight:800;font-size:clamp(48px,10vw,92px);letter-spacing:-0.045em;color:var(--ink);}
+    .mark .period{color:var(--ember);}
+    .stage.light{background:#F9F9F6;}
+    .stage.light .mark{color:#0F172A;}
+    .note{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:12px;}
+
+    .period-row{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 30px;}
+    @media(max-width:600px){.period-row{grid-template-columns:1fr;}}
+    .bigdot{font-weight:800;font-size:96px;line-height:1;color:var(--ember);text-align:center;}
+    .period-row .pt{font-weight:800;font-size:20px;margin-bottom:8px;letter-spacing:-0.01em;}
+    .period-row .pd{font-size:14px;color:var(--ink-2);line-height:1.6;}
+
+    .clear{position:relative;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:48px;display:flex;justify-content:center;}
+    .clearbox{position:relative;padding:48px;border:1px dashed var(--border-2);border-radius:8px;}
+    .clearbox::before{content:'1x clear space';position:absolute;top:-9px;left:16px;background:var(--card);padding:0 8px;font-family:var(--mono);font-size:10px;color:var(--subtle);}
+    .clearbox .mk{font-weight:800;font-size:clamp(32px,6vw,56px);letter-spacing:-0.04em;}
+    .clearbox .mk .period{color:var(--ember);}
+
+    .wm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+    @media(max-width:640px){.wm-grid{grid-template-columns:1fr;}}
+    .wm{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px 24px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;}
+    .wm .wn{font-weight:800;font-size:26px;letter-spacing:-0.03em;color:var(--wc);}
+    .wm .wl{font-family:var(--mono);font-size:11px;color:var(--subtle);}
+
+    .sizes{display:flex;align-items:baseline;gap:28px;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 30px;}
+    .sz{text-align:center;}
+    .sz .m{font-weight:800;letter-spacing:-0.03em;color:var(--ink);}
+    .sz .m .period{color:var(--ember);}
+    .sz .l{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:8px;}
+
+    .dd-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    @media(max-width:760px){.dd-grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:480px){.dd-grid{grid-template-columns:1fr;}}
+    .dd{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+    .dd .box{height:84px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;letter-spacing:-0.03em;border-bottom:1px solid var(--border);color:var(--ink);}
+    .dd .box .period{color:var(--ember);}
+    .dd .cap{padding:10px 14px;font-family:var(--mono);font-size:11.5px;display:flex;align-items:center;gap:7px;color:#FCA5A5;}
+    .dd .cap .x{color:var(--no);font-weight:700;}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}.fnav a:hover{color:var(--acc);}
+    @media(max-width:700px){section{padding:40px 0;}}
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in"><span style="color:var(--acc)">$</span><a href="../index.html">brand-system</a><span class="sep">/</span>brandbook<span class="sep">/</span><span class="cur">02-logo-system</span></div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Brandbook · 02</p>
+      <h1 class="h1">Logo System</h1>
+      <p class="lead">The <b>wordmark</b> is the logo. Plus Jakarta Sans, ExtraBold, tight tracking — and the <b>period</b> that only the parent carries.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section>
+      <p class="slabel">The Wordmark</p>
+      <div class="stage"><span class="mark">Culterio<span class="period">.</span></span></div>
+      <p class="note">Plus Jakarta Sans · 800 ExtraBold · tracking -0.045em · ink on dark.</p>
+      <div class="stage light" style="margin-top:12px;"><span class="mark">Culterio<span class="period">.</span></span></div>
+      <p class="note">On light surfaces (Ferma, John Adrian light): dark ink #0F172A, ember period stays.</p>
+      <p class="note">↓ Download outlined SVG assets (font-independent): <a href="../assets/logo/index.html" style="color:var(--acc)">assets/logo/</a> — dark · light · mono · white + sub-brand wordmarks.</p>
+    </section>
+
+    <section>
+      <p class="slabel">The Period — Signature</p>
+      <div class="period-row">
+        <div class="bigdot">.</div>
+        <div>
+          <div class="pt">The period is part of the brand.</div>
+          <div class="pd">It signals finality, precision, completeness — and it is always <span style="color:var(--ember);font-weight:600;">ember</span>. Only <b style="color:var(--ink)">Culterio.</b> carries it. Sub-brands never do: it's "Ferma", not "Ferma." Never render "Culterio" without it in official contexts.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Clear Space</p>
+      <div class="clear"><div class="clearbox"><span class="mk">Culterio<span class="period">.</span></span></div></div>
+      <p class="note">Minimum clear space = 1× the wordmark's cap height on all sides. Nothing enters this zone.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Minimum Sizes</p>
+      <div class="sizes">
+        <div class="sz"><div class="m" style="font-size:16px;">Culterio<span class="period">.</span></div><div class="l">min digital<br>16px</div></div>
+        <div class="sz"><div class="m" style="font-size:24px;">Culterio<span class="period">.</span></div><div class="l">comfortable<br>24px+</div></div>
+        <div class="sz"><div class="m" style="font-size:40px;">Culterio<span class="period">.</span></div><div class="l">hero / display</div></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Sub-brand Wordmarks</p>
+      <div class="wm-grid">
+        <div class="wm"><span class="wn" style="--wc:#5B9DFF">Vatra</span><span class="wl">cobalt</span></div>
+        <div class="wm"><span class="wn" style="--wc:#A78BFA">Cuget Pro</span><span class="wl">violet</span></div>
+        <div class="wm"><span class="wn" style="--wc:#7FB985">Ferma</span><span class="wl">forest</span></div>
+        <div class="wm"><span class="wn" style="--wc:#7FB985">Studio</span><span class="wl">forest</span></div>
+        <div class="wm"><span class="wn" style="--wc:#5B9DFF">John Adrian</span><span class="wl">cobalt + ember</span></div>
+        <div class="wm"><span class="wn" style="--wc:#94A3B8">Git</span><span class="wl">specimen</span></div>
+      </div>
+      <p class="note">Same wordmark treatment, each in its own accent. No period — that belongs to the parent.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Misuse — Never</p>
+      <div class="dd-grid">
+        <div class="dd"><div class="box" style="transform:scaleX(1.4);">Culterio<span class="period">.</span></div><div class="cap"><span class="x">✕</span> stretch or distort</div></div>
+        <div class="dd"><div class="box" style="transform:rotate(-8deg);">Culterio<span class="period">.</span></div><div class="cap"><span class="x">✕</span> rotate or skew</div></div>
+        <div class="dd"><div class="box" style="text-shadow:0 4px 12px rgba(91,157,255,.8);">Culterio<span class="period">.</span></div><div class="cap"><span class="x">✕</span> add shadow / glow</div></div>
+        <div class="dd"><div class="box"><span style="background:linear-gradient(90deg,#F97316,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent;">Culterio.</span></div><div class="cap"><span class="x">✕</span> gradient fill</div></div>
+        <div class="dd"><div class="box">Culterio<span style="color:#10B981">.</span></div><div class="cap"><span class="x">✕</span> recolor the period</div></div>
+        <div class="dd"><div class="box" style="font-family:Georgia,serif;font-weight:400;">Culterio<span class="period">.</span></div><div class="cap"><span class="x">✕</span> substitute the font</div></div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Brandbook 02 / 07</div>
+      <nav class="fnav"><a href="01-brand-architecture.html">← 01 Architecture</a><a href="03-color-system.html">03 Color →</a></nav>
+    </div>
+  </footer>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>

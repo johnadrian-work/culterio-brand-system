@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Adrian — Personal Brand Profile</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Personal brand profile for John Adrian — Product Designer, Developer, Agri-Tech Founder. Editorial, warm, light + dark. Cobalt + ember. johnadrian.work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      /* Consuming app brand — light (from johnadrian.work) */
+      --cobalt:#004494;--cobalt-600:#003A78;--cobalt-soft:#EBF2FF;
+      --ember:#F97316;--ember-600:#EA580C;--ember-soft:#FFF1E6;
+      --ink:#0F172A;--ink-soft:#334155;--ink-mut:#64748B;
+      --paper:#FAF6EF;--block-cream:#F6EFE2;--block-sky:#E9F0FC;--block-peach:#FCEEE0;--block-mist:#EEF2F6;
+      --card:#FFFFFF;--line:rgba(15,23,42,.10);--line-2:rgba(15,23,42,.05);
+      --shadow:0 2px 4px rgba(15,23,42,.04),0 18px 40px -22px rgba(15,23,42,.18);
+      --font:'Plus Jakarta Sans',system-ui,sans-serif;
+      --display:'Geist','Plus Jakarta Sans',sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --r-card:28px;--r-lg:40px;--maxw:1080px;
+      --ease:cubic-bezier(.2,.8,.2,1);
+      color-scheme:light;
+    }
+    :root[data-theme="dark"]{
+      --cobalt:#5B9DFF;--cobalt-600:#4080EB;--cobalt-soft:#16335C;
+      --ember:#FB923C;--ember-600:#FDBA74;--ember-soft:#3A2412;
+      --ink:#F8FAFC;--ink-soft:#E2E8F0;--ink-mut:#94A3B8;
+      --paper:#0B1220;--block-cream:#0F172A;--block-sky:#0E1A2E;--block-peach:#1E1710;--block-mist:#0F172A;
+      --card:#11192B;--line:rgba(255,255,255,.10);--line-2:rgba(255,255,255,.05);
+      --shadow:0 2px 4px rgba(0,0,0,.4),0 18px 40px -22px rgba(0,0,0,.7);
+      color-scheme:dark;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{font-family:var(--font);background:var(--paper);color:var(--ink-soft);line-height:1.55;min-height:100vh;overflow-x:hidden;transition:background .4s var(--ease),color .4s var(--ease);}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,40px);}
+
+    /* topbar */
+    .top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-2);}
+    .top-in{max-width:var(--maxw);margin:0 auto;padding:14px clamp(20px,5vw,40px);display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .bm{font-family:var(--mono);font-size:12px;color:var(--ink-mut);display:flex;align-items:center;gap:8px;}
+    .bm a:hover{color:var(--cobalt);}
+    .bm .sep{opacity:.5;}
+    .bm .cur{color:var(--cobalt);}
+    .toggle{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9999px;padding:7px 14px;cursor:pointer;transition:border-color .2s,transform .1s;}
+    .toggle:hover{border-color:var(--cobalt);}
+    .toggle:active{transform:scale(.97);}
+
+    section{padding:clamp(56px,9vw,96px) 0;}
+    .ground{position:relative;}
+    .ground::before{content:'';position:absolute;inset:0;z-index:-1;}
+    .g-sky::before{background:var(--block-sky);}
+    .g-peach::before{background:var(--block-peach);}
+    .g-cream::before{background:var(--block-cream);}
+    .g-mist::before{background:var(--block-mist);}
+
+    .kicker{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt);margin-bottom:16px;}
+    .kicker .em{color:var(--ember);}
+
+    /* hero */
+    .hero{padding:clamp(72px,12vw,132px) 0 clamp(48px,8vw,88px);}
+    .h-name{font-family:var(--display);font-weight:800;font-size:clamp(52px,11vw,116px);line-height:.92;letter-spacing:-0.04em;color:var(--ink);margin-bottom:22px;}
+    .h-name .em{color:var(--ember);}
+    .h-tag{font-size:clamp(18px,2.6vw,26px);font-weight:500;color:var(--ink-soft);max-width:24ch;line-height:1.3;margin-bottom:28px;}
+    .pills{display:flex;gap:10px;flex-wrap:wrap;}
+    .pill{font-family:var(--mono);font-size:12px;font-weight:500;background:var(--card);border:1px solid var(--line);border-radius:9999px;padding:8px 15px;display:inline-flex;align-items:center;gap:8px;}
+    .pill .d{width:7px;height:7px;border-radius:50%;background:var(--cobalt);}
+    .pill .d.em{background:var(--ember);}
+
+    .lead{font-family:var(--display);font-weight:700;font-size:clamp(24px,4vw,40px);letter-spacing:-0.02em;line-height:1.12;color:var(--ink);max-width:20ch;margin-bottom:14px;}
+    .lead .c{color:var(--cobalt);}.lead .em{color:var(--ember);}
+    .sub{font-size:16px;color:var(--ink-mut);max-width:56ch;}
+
+    /* cards */
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);padding:clamp(24px,4vw,40px);}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px;}
+    @media(max-width:760px){.grid2{grid-template-columns:1fr;}}
+
+    .idrow{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-2);}
+    .idrow:last-child{border-bottom:none;}
+    .idk{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ink-mut);}
+    .idv{font-size:15px;color:var(--ink);}
+    .idv .c{color:var(--cobalt);font-weight:600;}.idv .em{color:var(--ember);font-weight:600;}
+    .idv .sm{display:block;margin-top:3px;font-size:12.5px;color:var(--ink-mut);font-family:var(--mono);}
+    .roles{display:flex;flex-wrap:wrap;gap:7px;}
+    .role{font-family:var(--mono);font-size:12px;font-weight:600;padding:5px 11px;border-radius:9999px;background:var(--cobalt-soft);color:var(--cobalt);}
+
+    .swgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:32px;}
+    .sw{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+    .swc{height:96px;display:flex;align-items:flex-end;padding:12px;}
+    .swhex{font-family:var(--mono);font-size:12px;font-weight:700;}
+    .swi{background:var(--card);padding:12px 14px;}
+    .swn{font-size:13px;font-weight:700;color:var(--ink);}
+    .swr{font-size:11.5px;color:var(--ink-mut);margin-top:2px;}
+
+    .typ-display{font-family:var(--display);font-weight:800;font-size:clamp(40px,7vw,72px);letter-spacing:-0.04em;color:var(--ink);line-height:1;margin-bottom:16px;}
+    .typ-body{font-size:17px;color:var(--ink-soft);line-height:1.6;max-width:56ch;}
+    .tspecs{display:flex;gap:22px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--ink-mut);margin-top:20px;}
+    .tspecs b{color:var(--ink);font-weight:600;}
+
+    .princ{padding:22px 0;border-bottom:1px solid var(--line-2);}
+    .princ:last-child{border-bottom:none;}
+    .pt{font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:-0.01em;color:var(--ink);margin-bottom:6px;}
+    .pd{font-size:14.5px;color:var(--ink-soft);line-height:1.55;max-width:64ch;}
+    .pd .c{color:var(--cobalt);font-weight:600;}.pd .em{color:var(--ember);font-weight:600;}
+
+    .cta{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-weight:700;font-size:16px;color:var(--paper);background:var(--cobalt);border-radius:9999px;padding:14px 26px;margin-top:8px;transition:transform .15s var(--ease),background .2s;}
+    .cta:hover{transform:translateY(-2px);background:var(--cobalt-600);}
+
+    footer{border-top:1px solid var(--line);padding:40px 0 64px;}
+    .foot{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+    .fbrand{font-family:var(--display);font-weight:800;font-size:22px;color:var(--ink);}
+    .fmeta{font-family:var(--mono);font-size:12px;color:var(--ink-mut);text-align:right;line-height:1.5;}
+    .fmeta .v{color:var(--cobalt);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:13px;}
+    .fnav a{color:var(--ink-mut);}.fnav a:hover{color:var(--cobalt);}
+    @media(max-width:560px){.fmeta{text-align:left;}.foot{flex-direction:column;align-items:flex-start;}}
+  </style>
+</head>
+<body>
+
+  <div class="top">
+    <div class="top-in">
+      <div class="bm"><a href="../index.html">brand-system</a><span class="sep">/</span>subbrand-profiles<span class="sep">/</span><span class="cur">john-adrian</span></div>
+      <button class="toggle" id="tg" aria-label="Toggle theme"><span id="tgIcon">☾</span> <span id="tgLbl">Dark</span></button>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Personal brand · <span class="em">johnadrian.work</span></p>
+      <h1 class="h-name">John Adrian<span class="em">.</span></h1>
+      <p class="h-tag">Building tools for the land and the mind.</p>
+      <div class="pills">
+        <span class="pill"><span class="d"></span>Product Designer</span>
+        <span class="pill"><span class="d"></span>Developer</span>
+        <span class="pill"><span class="d em"></span>Agri-Tech Founder</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Identity -->
+  <section class="ground g-sky">
+    <div class="wrap">
+      <p class="kicker">Identity</p>
+      <h2 class="lead">A designer who <span class="c">ships</span> — and <span class="em">founds</span>.</h2>
+      <p class="sub">Warm, editorial, human. Cobalt + ember using the Blueprint design language, with light and dark. The personal brand lives inside Culterio, not beside it.</p>
+      <div class="card" style="margin-top:32px;">
+        <div class="idrow"><span class="idk">Type</span><span class="idv">Personal brand · portfolio</span></div>
+        <div class="idrow"><span class="idk">Title</span><span class="idv">Product Designer &amp; Agri-Tech Founder</span></div>
+        <div class="idrow"><span class="idk">Roles</span><div class="idv"><div class="roles"><span class="role">UX/UI Designer</span><span class="role">Developer</span><span class="role">Agri-Tech Founder</span></div></div></div>
+        <div class="idrow"><span class="idk">Domain</span><span class="idv"><span class="c">johnadrian.work</span><span class="sm">Canonical personal-brand domain.</span></span></div>
+        <div class="idrow"><span class="idk">Signature</span><span class="idv"><span class="c">Cobalt</span> + <span class="em">Ember</span> · same family as Vatra</span></div>
+        <div class="idrow"><span class="idk">Themes</span><span class="idv">Light (cream) + Dark <span style="color:var(--ink-mut)">— toggle above, both first-class</span></span></div>
+        <div class="idrow"><span class="idk">Voice</span><span class="idv" style="font-style:italic;">Thoughtful, research-driven, design-focused. Human.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Color -->
+  <section class="ground g-peach">
+    <div class="wrap">
+      <p class="kicker">Color</p>
+      <h2 class="lead">Cobalt for <span class="c">structure</span>, ember for <span class="em">warmth</span>.</h2>
+      <p class="sub">Warm cream in light, deep navy in dark — the accents hold across both. Section grounds are soft pastels tinted from the two brand colors.</p>
+      <div class="swgrid">
+        <div class="sw"><div class="swc" style="background:#004494"><span class="swhex" style="color:rgba(255,255,255,.85)">#004494</span></div><div class="swi"><div class="swn">Cobalt — Signature</div><div class="swr">Primary, links, structure.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#F97316"><span class="swhex" style="color:rgba(0,0,0,.55)">#F97316</span></div><div class="swi"><div class="swn">Ember — Warm</div><div class="swr">Accent, personality.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#FAF6EF;border-bottom:1px solid var(--line)"><span class="swhex" style="color:#64748B">#FAF6EF</span></div><div class="swi"><div class="swn">Cream — Light base</div><div class="swr">Warm paper canvas.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#0B1220"><span class="swhex" style="color:rgba(255,255,255,.7)">#0B1220</span></div><div class="swi"><div class="swn">Navy — Dark base</div><div class="swr">Shared Blueprint ground.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#E9F0FC"><span class="swhex" style="color:#334155">#E9F0FC</span></div><div class="swi"><div class="swn">Sky — Cobalt tint</div><div class="swr">Section ground (pastel).</div></div></div>
+        <div class="sw"><div class="swc" style="background:#FCEEE0"><span class="swhex" style="color:#334155">#FCEEE0</span></div><div class="swi"><div class="swn">Peach — Ember tint</div><div class="swr">Section ground (pastel).</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Typography -->
+  <section class="ground g-cream">
+    <div class="wrap">
+      <p class="kicker">Typography</p>
+      <div class="grid2">
+        <div class="card">
+          <div class="typ-display">John Adrian</div>
+          <div class="tspecs"><span>Display: <b>Geist</b></span><span>Weight: <b>800</b></span><span>Tracking: <b>-0.04em</b></span></div>
+        </div>
+        <div class="card">
+          <div class="typ-body">Editorial, generous, human. Geist for display gives it a modern engineered edge; Plus Jakarta Sans carries the body — the same face as the whole Culterio family.</div>
+          <div class="tspecs"><span>Body: <b>Plus Jakarta Sans</b></span><span>Mono: <b>JetBrains Mono</b></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="ground g-mist">
+    <div class="wrap">
+      <p class="kicker">Principles</p>
+      <div class="card">
+        <div class="princ"><div class="pt">Designer who ships</div><div class="pd">Product designer AND developer AND founder. The portfolio proves it — research, design, and working code, not just mockups.</div></div>
+        <div class="princ"><div class="pt">Light and dark, both first-class</div><div class="pd">Not a dark theme with a light afterthought. Both are designed — warm cream by day, deep navy by night. <span class="c">Toggle it above.</span></div></div>
+        <div class="princ"><div class="pt">Family, personalized</div><div class="pd">Cobalt + <span class="em">ember</span> — the same signature as Vatra. The personal brand sits inside Culterio, using the Blueprint design language.</div></div>
+        <div class="princ"><div class="pt">Land and mind</div><div class="pd">Agri-tech and AI. The tagline is the thesis — tools for the field and tools for thought, built by the same hands.</div></div>
+      </div>
+      <div style="margin-top:28px;"><a class="cta" href="https://johnadrian.work" target="_blank" rel="noopener">Visit johnadrian.work →</a></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <div class="fbrand">John Adrian<span style="color:var(--ember)">.</span></div>
+        <div style="font-size:13px;color:var(--ink-mut);margin-top:6px;">Building tools for the land and the mind.</div>
+      </div>
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026<br>Personal Brand Profile · under Culterio.</div>
+    </div>
+    <div class="wrap" style="margin-top:20px;"><nav class="fnav"><a href="studio.html">← Studio</a><a href="../index.html">Brand Hub →</a></nav></div>
+  </footer>
+
+  <script>
+    (function(){
+      var root=document.documentElement,btn=document.getElementById('tg'),ic=document.getElementById('tgIcon'),lb=document.getElementById('tgLbl');
+      function apply(t){root.setAttribute('data-theme',t);var dark=t==='dark';ic.textContent=dark?'☀':'☾';lb.textContent=dark?'Light':'Dark';try{localStorage.setItem('ja-theme',t);}catch(e){}}
+      var saved;try{saved=localStorage.getItem('ja-theme');}catch(e){}
+      apply(saved||'light');
+      btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});
+    })();
+  </script>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>

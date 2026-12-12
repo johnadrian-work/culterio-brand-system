@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 — Brand Architecture | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio brand architecture — one design language from a consuming app, parent + six sub-brands, each with a single signature accent." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#5B9DFF;--acc-soft:rgba(0,68,148,0.18);
+      --ember:#F97316;--cobalt:#5B9DFF;--violet:#A78BFA;--green:#7FB985;--gold:#E8B84B;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:1000px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:52px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}.crumb-in .sep{color:var(--faint);}.crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:26px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{padding:72px 0 40px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    .h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:52ch;}
+    .lead b{color:var(--ink);}
+
+    /* one idea */
+    .oneidea{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 30px;font-size:clamp(18px,2.6vw,24px);font-weight:600;letter-spacing:-0.01em;line-height:1.4;color:var(--ink-2);}
+    .oneidea b{color:var(--acc);}.oneidea .em{color:var(--ember);}
+
+    /* tree */
+    .tree{display:flex;flex-direction:column;align-items:center;gap:0;}
+    .parent{text-align:center;background:var(--card);border:2px solid var(--ember);border-radius:16px;padding:20px 34px;box-shadow:0 0 40px rgba(249,115,22,0.18);}
+    .parent .pn{font-weight:800;font-size:26px;letter-spacing:-0.03em;}
+    .parent .pn .em{color:var(--ember);}
+    .parent .ps{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-top:4px;}
+    .stem{width:2px;height:32px;background:linear-gradient(var(--border-2),var(--border));}
+    .kids{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%;}
+    @media(max-width:760px){.kids{grid-template-columns:repeat(2,1fr);}}
+    @media(max-width:480px){.kids{grid-template-columns:1fr;}}
+    .kid{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--kc);border-radius:12px;padding:16px 18px;transition:transform .18s,border-color .18s;}
+    .kid:hover{transform:translateY(-3px);border-color:var(--kc);}
+    .kid .kn{font-weight:800;font-size:17px;letter-spacing:-0.02em;color:var(--kc);}
+    .kid .kr{font-size:12.5px;color:var(--muted);margin-top:3px;}
+    .kid .kd{font-family:var(--mono);font-size:11px;color:var(--subtle);margin-top:8px;}
+
+    /* DNA table */
+    .tbl{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+    .tbl th{text-align:left;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);padding:14px 16px;background:var(--sunken);border-bottom:1px solid var(--border);}
+    .tbl td{padding:13px 16px;border-bottom:1px solid var(--border);color:var(--ink-2);}
+    .tbl tr:last-child td{border-bottom:none;}
+    .tbl .bn{font-weight:800;color:var(--bc);}
+    .dotc{display:inline-flex;align-items:center;gap:7px;}
+    .dotc .dd{width:11px;height:11px;border-radius:3px;}
+    .mono{font-family:var(--mono);font-size:12px;color:var(--muted);}
+
+    .rules{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    @media(max-width:700px){.rules{grid-template-columns:1fr;}}
+    .rule{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 22px;}
+    .rule .rt{font-weight:800;font-size:15px;color:var(--acc);margin-bottom:7px;letter-spacing:-0.01em;}
+    .rule .rd{font-size:13.5px;color:var(--ink-2);line-height:1.55;}
+    .rule .rd code{font-family:var(--mono);font-size:12px;color:var(--ember);background:var(--sunken);padding:1px 6px;border-radius:5px;}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}.fnav a:hover{color:var(--acc);}
+
+    @media(max-width:700px){section{padding:40px 0;}.tbl{font-size:12px;}.tbl th,.tbl td{padding:10px;}}
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in"><span style="color:var(--acc)">$</span><a href="../index.html">brand-system</a><span class="sep">/</span>brandbook<span class="sep">/</span><span class="cur">01-brand-architecture</span></div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Brandbook · 01</p>
+      <h1 class="h1">Brand Architecture</h1>
+      <p class="lead">One design language from <b>a consuming app</b>. A parent and six sub-brands, each wearing the same skeleton and changing exactly one thing — <b>its signature accent</b>.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section>
+      <p class="slabel">The One Idea</p>
+      <div class="oneidea">Every Culterio surface shares the same font, dark canvas, spacing and structure. The only thing a brand changes is <b>its one accent</b>. If two surfaces don't feel like siblings, one is <span class="em">wrong</span>.</div>
+    </section>
+
+    <section>
+      <p class="slabel">Hierarchy</p>
+      <div class="tree">
+        <div class="parent"><div class="pn">Culterio<span class="em">.</span></div><div class="ps">parent · umbrella</div></div>
+        <div class="stem"></div>
+        <div class="kids">
+          <a class="kid" style="--kc:#5B9DFF" href="../subbrand-profiles/vatra.html"><div class="kn">Vatra</div><div class="kr">Personal hub · reference</div><div class="kd">example.invalid</div></a>
+          <a class="kid" style="--kc:#A78BFA" href="../subbrand-profiles/cuget-pro.html"><div class="kn">Cuget Pro</div><div class="kr">AI memory product</div><div class="kd">example.invalid</div></a>
+          <a class="kid" style="--kc:#7FB985" href="../subbrand-profiles/ferma.html"><div class="kn">Ferma</div><div class="kr">Farm Management</div><div class="kd">example.invalid</div></a>
+          <a class="kid" style="--kc:#7FB985" href="../subbrand-profiles/studio.html"><div class="kn">Studio</div><div class="kr">FS25 map toolkit</div><div class="kd">desktop app</div></a>
+          <a class="kid" style="--kc:#5B9DFF" href="../subbrand-profiles/john-adrian.html"><div class="kn">John Adrian</div><div class="kr">Personal brand</div><div class="kd">johnadrian.work</div></a>
+          <div class="kid" style="--kc:#94A3B8"><div class="kn" style="color:var(--muted)">Git</div><div class="kr">Wordmark specimen</div><div class="kd">example.invalid</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">DNA — one row per brand</p>
+      <div style="overflow-x:auto;">
+      <table class="tbl">
+        <thead><tr><th>Brand</th><th>Accent</th><th>Theme</th><th>Role</th><th>Domain</th></tr></thead>
+        <tbody>
+          <tr style="--bc:#F97316"><td class="bn">Culterio.</td><td><span class="dotc"><span class="dd" style="background:#F97316"></span>Ember</span></td><td>Dark</td><td>Parent / umbrella</td><td class="mono">culterio.com</td></tr>
+          <tr style="--bc:#5B9DFF"><td class="bn">Vatra</td><td><span class="dotc"><span class="dd" style="background:#004494"></span>Cobalt + Ember</span></td><td>Dark</td><td>Hub · reference</td><td class="mono">example.invalid</td></tr>
+          <tr style="--bc:#A78BFA"><td class="bn">Cuget Pro</td><td><span class="dotc"><span class="dd" style="background:#8B5CF6"></span>Violet</span></td><td>Dark</td><td>AI memory product</td><td class="mono">example.invalid</td></tr>
+          <tr style="--bc:#7FB985"><td class="bn">Ferma</td><td><span class="dotc"><span class="dd" style="background:#2D5016"></span>Forest + Gold</span></td><td>Light</td><td>Farm Management</td><td class="mono">example.invalid</td></tr>
+          <tr style="--bc:#7FB985"><td class="bn">Studio</td><td><span class="dotc"><span class="dd" style="background:#2D5016"></span>Forest + Gold</span></td><td>Dark</td><td>FS25 map toolkit</td><td class="mono">desktop app</td></tr>
+          <tr style="--bc:#5B9DFF"><td class="bn">John Adrian</td><td><span class="dotc"><span class="dd" style="background:#004494"></span>Cobalt + Ember</span></td><td>Light + Dark</td><td>Personal brand</td><td class="mono">johnadrian.work</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="mono" style="margin-top:14px;"><span style="color:var(--faint)">Shared by all: Plus Jakarta Sans · JetBrains Mono (data) · #0B1220 canvas (Ferma = light) · same spacing &amp; radius. Sanctioned exceptions: John Adrian display = Geist · Ferma = Manrope + Inter, radius 4/6/8/12.</span></p>
+    </section>
+
+    <section>
+      <p class="slabel">Rules that hold the system</p>
+      <div class="rules">
+        <div class="rule"><div class="rt">The period</div><div class="rd">Only the parent carries it: <code>Culterio.</code> Sub-brands never do — it's <code>Ferma</code>, not <code>Ferma.</code></div></div>
+        <div class="rule"><div class="rt">One accent per surface</div><div class="rd">Never two brands' colors on one page. Agriculturals (Ferma, Studio) keep green; the rest stay in blue/violet/ember.</div></div>
+        <div class="rule"><div class="rt">Use the current brand name</div><div class="rd">The personal hub is <code>Vatra</code>. Use this name consistently.</div></div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Brandbook 01 / 07</div>
+      <nav class="fnav"><a href="../index.html">← Brand Hub</a><a href="02-logo-system.html">02 Logo →</a></nav>
+    </div>
+  </footer>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>

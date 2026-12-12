@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04 — Typography | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio typography — the 2-font system: Plus Jakarta Sans + JetBrains Mono. Scale, weights, specimens, pairing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#5B9DFF;--ember:#F97316;--success:#10B981;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:1000px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:52px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}.crumb-in .sep{color:var(--faint);}.crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{padding:72px 0 40px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    .h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:52ch;}
+    .lead b{color:var(--ink);}
+
+    .fam{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    @media(max-width:700px){.fam{grid-template-columns:1fr;}}
+    .fcard{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 28px;}
+    .fcard .big{font-size:64px;font-weight:800;letter-spacing:-0.03em;line-height:1;color:var(--ink);margin-bottom:14px;}
+    .fcard.mono .big{font-family:var(--mono);font-weight:700;}
+    .fcard .fn{font-weight:800;font-size:18px;margin-bottom:4px;}
+    .fcard .fr{font-size:13px;color:var(--muted);margin-bottom:14px;}
+    .fcard .set{font-size:22px;color:var(--ink-2);letter-spacing:0.01em;}
+    .fcard.mono .set{font-family:var(--mono);}
+    .fcard .meta{font-family:var(--mono);font-size:11px;color:var(--subtle);margin-top:14px;}
+
+    /* scale */
+    .scale{display:flex;flex-direction:column;gap:4px;}
+    .srow{display:flex;align-items:baseline;gap:18px;padding:8px 0;border-bottom:1px solid var(--border);}
+    .srow:last-child{border-bottom:none;}
+    .srow .tok{font-family:var(--mono);font-size:11px;color:var(--muted);width:54px;flex-shrink:0;}
+    .srow .px{font-family:var(--mono);font-size:11px;color:var(--faint);width:52px;flex-shrink:0;}
+    .srow .sp{font-weight:700;letter-spacing:-0.02em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+    /* weights */
+    .wts{display:flex;flex-wrap:wrap;gap:10px;}
+    .wt{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 18px;}
+    .wt .n{font-size:22px;letter-spacing:-0.02em;color:var(--ink);}
+    .wt .l{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:4px;}
+
+    /* mono demo */
+    .code{background:#070C15;border:1px solid var(--border);border-radius:12px;padding:22px 24px;font-family:var(--mono);font-size:14px;line-height:1.8;color:var(--ink-2);}
+    .code .kw{color:var(--acc);}.code .st{color:var(--success);}.code .cm{color:var(--faint);}.code .nu{color:var(--ember);}
+
+    .note{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:14px;}
+    .note b{color:var(--ink-2);}
+    .retired{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
+    .rt{font-family:var(--mono);font-size:11.5px;color:var(--subtle);background:var(--sunken);border:1px solid var(--border-2);border-radius:6px;padding:4px 10px;text-decoration:line-through;}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}.fnav a:hover{color:var(--acc);}
+    @media(max-width:700px){section{padding:40px 0;}}
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in"><span style="color:var(--acc)">$</span><a href="../index.html">brand-system</a><span class="sep">/</span>brandbook<span class="sep">/</span><span class="cur">04-typography</span></div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Brandbook · 04</p>
+      <h1 class="h1">Typography</h1>
+      <p class="lead">Two families, the whole ecosystem. <b>Plus Jakarta Sans</b> for everything human, <b>JetBrains Mono</b> for everything machine.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section>
+      <p class="slabel">The 2-Font System</p>
+      <div class="fam">
+        <div class="fcard">
+          <div class="big">Aa</div>
+          <div class="fn">Plus Jakarta Sans</div>
+          <div class="fr">Display · headings · body — universal</div>
+          <div class="set">Bold, big, geometric.</div>
+          <div class="meta">weights 400–800</div>
+        </div>
+        <div class="fcard mono">
+          <div class="big">Aa</div>
+          <div class="fn">JetBrains Mono</div>
+          <div class="fr">Code · data · terminal — locked</div>
+          <div class="set">$ status --all ⎿ ok</div>
+          <div class="meta">weights 400–700 · every brand</div>
+        </div>
+      </div>
+      <p class="note"><b>The whole ecosystem shares Plus Jakarta Sans.</b> No third family without re-ratifying BRAND_RULES.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Type Scale</p>
+      <div class="scale">
+        <div class="srow"><span class="tok">7xl</span><span class="px">96px</span><span class="sp" style="font-size:52px;">Blueprint</span></div>
+        <div class="srow"><span class="tok">5xl</span><span class="px">56px</span><span class="sp" style="font-size:40px;">Bold. Big.</span></div>
+        <div class="srow"><span class="tok">4xl</span><span class="px">44px</span><span class="sp" style="font-size:34px;">Headline</span></div>
+        <div class="srow"><span class="tok">3xl</span><span class="px">32px</span><span class="sp" style="font-size:28px;">Section title</span></div>
+        <div class="srow"><span class="tok">2xl</span><span class="px">24px</span><span class="sp" style="font-size:22px;">Sub-heading</span></div>
+        <div class="srow"><span class="tok">lg</span><span class="px">18px</span><span class="sp" style="font-size:18px;font-weight:500;">Lead paragraph</span></div>
+        <div class="srow"><span class="tok">base</span><span class="px">16px</span><span class="sp" style="font-size:16px;font-weight:400;">Body text — the default reading size.</span></div>
+        <div class="srow"><span class="tok">sm</span><span class="px">14px</span><span class="sp" style="font-size:14px;font-weight:400;color:var(--ink-2);">Secondary / captions</span></div>
+        <div class="srow"><span class="tok">xs</span><span class="px">12px</span><span class="sp" style="font-size:12px;font-weight:400;color:var(--muted);">Labels · minimum body</span></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Weights</p>
+      <div class="wts">
+        <div class="wt"><div class="n" style="font-weight:400;">Aa</div><div class="l">400 Regular</div></div>
+        <div class="wt"><div class="n" style="font-weight:500;">Aa</div><div class="l">500 Medium</div></div>
+        <div class="wt"><div class="n" style="font-weight:600;">Aa</div><div class="l">600 SemiBold</div></div>
+        <div class="wt"><div class="n" style="font-weight:700;">Aa</div><div class="l">700 Bold</div></div>
+        <div class="wt"><div class="n" style="font-weight:800;">Aa</div><div class="l">800 ExtraBold</div></div>
+      </div>
+      <p class="note">Headlines &amp; wordmarks: <b>800</b>. UI &amp; headings: <b>600–700</b>. Body: <b>400–500</b>.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Data &amp; Code — JetBrains Mono</p>
+      <div class="code"><span class="kw">const</span> type = {<br>
+        &nbsp;&nbsp;display: <span class="st">"Plus Jakarta Sans"</span>,<br>
+        &nbsp;&nbsp;mono: <span class="st">"JetBrains Mono"</span>,<br>
+        &nbsp;&nbsp;families: <span class="nu">2</span>, <span class="cm">// the whole system</span><br>
+        &nbsp;&nbsp;maxPerPage: <span class="nu">2</span>,<br>
+      };
+      </div>
+      <p class="note">Prompts <b>$ &gt; ⎿</b>, tabular numbers, code and data always in mono.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Retired in v3.0</p>
+      <p class="note">Everything collapsed into the 2-font system:</p>
+      <div class="retired">
+        <span class="rt">Syne</span><span class="rt">Manrope</span><span class="rt">Inter</span><span class="rt">Fraunces</span><span class="rt">Sora</span><span class="rt">DM Sans</span><span class="rt">Playfair Display</span><span class="rt">Cormorant Garamond</span><span class="rt">IBM Plex Mono</span>
+      </div>
+      <p class="note" style="margin-top:12px;">Exceptions (sanctioned, §4 BRAND_RULES): John Adrian's site may use <b>Geist</b> for display as a personal flourish — Plus Jakarta Sans remains its body. <b>Ferma</b> uses <b>Manrope</b> (headings) + <b>Inter</b> (body) — the Calm Precision system ratified against a consuming app, 2026-07-16. Plus Jakarta Sans stays the ecosystem default.</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Brandbook 04 / 07</div>
+      <nav class="fnav"><a href="03-color-system.html">← 03 Color</a><a href="05-voice-tone.html">05 Voice →</a></nav>
+    </div>
+  </footer>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>

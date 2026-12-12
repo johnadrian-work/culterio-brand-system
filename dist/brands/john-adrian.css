@@ -1,0 +1,41 @@
+/* Culterio. Brand System — generated from tokens/ · v3.12.0
+   DO NOT EDIT — run: node build/build-css.mjs
+   Brand: John Adrian */
+
+:root {
+  --brand-background: #FAF6EF;
+  --brand-background-secondary: #F6EFE2;
+  --brand-card: #FFFFFF;
+  --brand-foreground: #0F172A;
+  --brand-foreground-soft: #334155;
+  --brand-foreground-muted: #64748B;
+  --brand-accent: #004494;
+  --brand-accent-hover: #003A78;
+  --brand-accent-warm: #F97316;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: rgba(15,23,42,0.10);
+  --brand-ring: #004494;
+  --brand-block-cream: #F6EFE2;
+  --brand-block-sky: #E9F0FC;
+  --brand-block-peach: #FCEEE0;
+  --brand-block-mist: #EEF2F6;
+  --brand-font-display: 'Geist', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-card: #11192B;
+  --brand-foreground: #F8FAFC;
+  --brand-accent: #5B9DFF;
+  --brand-accent-warm: #FB923C;
+  --brand-border: rgba(255,255,255,0.10);
+  --brand-block-sky: #0E1A2E;
+  --brand-block-peach: #1E1710;
+}

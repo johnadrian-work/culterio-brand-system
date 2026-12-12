@@ -1,0 +1,1060 @@
+[
+  {
+    "slug": "culterio-parent",
+    "tokens": "tokens-culterio.json",
+    "name": "Culterio.",
+    "tagline": "Building tools for the land and the mind.",
+    "status": null,
+    "tags": [
+      "Parent Brand",
+      "Founded 2024",
+      "6 Products"
+    ],
+    "identity": [
+      {
+        "label": "Type",
+        "value": "Parent Brand",
+        "note": "/ Umbrella"
+      },
+      {
+        "label": "Founded",
+        "value": "2024",
+        "note": null
+      },
+      {
+        "label": "Creator",
+        "value": "John Adrian",
+        "note": null
+      },
+      {
+        "label": "Primary Domain",
+        "value": "culterio.com",
+        "note": null
+      },
+      {
+        "label": "Example Domain",
+        "value": "example.invalid",
+        "note": "Illustrative placeholder only"
+      },
+      {
+        "label": "Products",
+        "value": [
+          "Ferma",
+          "Vatra",
+          "Cuget Pro",
+          "Studio",
+          "John Adrian",
+          "Git"
+        ],
+        "note": null
+      },
+      {
+        "label": "Tagline",
+        "value": "\"Building tools for the land and the mind.\"",
+        "note": null
+      },
+      {
+        "label": "Design System",
+        "value": "Blueprint",
+        "note": "v3.0 — July 2026"
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#F97316",
+        "name": "Ember — Signature",
+        "role": "Culterio's accent. Cursor, highlights."
+      },
+      {
+        "hex": "#0B1220",
+        "name": "Void — Canvas",
+        "role": "The dark ground. Base layer."
+      },
+      {
+        "hex": "#0F172A",
+        "name": "Slate — Surface",
+        "role": "Cards, elevated panels."
+      },
+      {
+        "hex": "#10B981",
+        "name": "Emerald — Success",
+        "role": "Online, live, confirmed."
+      },
+      {
+        "hex": "#EF4444",
+        "name": "Red — Error",
+        "role": "Failures, critical alerts."
+      },
+      {
+        "hex": "#F8FAFC",
+        "name": "Ink — Text",
+        "role": "Body copy, headings on dark."
+      }
+    ],
+    "typography": [
+      {
+        "role": "Display",
+        "label": "Display — Plus Jakarta Sans 800",
+        "family": "Plus Jakarta Sans",
+        "weight": "800 ExtraBold",
+        "tracking": "-0.04em",
+        "use": "Headlines, wordmarks",
+        "sample": "Culterio."
+      },
+      {
+        "role": "Data & Code",
+        "label": "Data & Code — JetBrains Mono",
+        "family": "JetBrains Mono",
+        "use": "Data, code, labels, terminal",
+        "sample": null,
+        "code": "const brand = {\n  name: \"Culterio\",\n  type: \"parent\",\n  accent: \"#F97316\", // ember — signature\n  canvas: \"#0B1220\", // Blueprint dark\n  founded: 2024,\n};"
+      }
+    ],
+    "principles": [
+      {
+        "title": "One language",
+        "body": "Every Culterio surface shares the same skeleton — Plus Jakarta Sans, dark canvas, spacing, radius. If two surfaces don't feel like siblings, one is wrong."
+      },
+      {
+        "title": "Bold. Big. Future.",
+        "body": "Large display type, extra-bold weight, tight tracking. Confident, not timid. The interface should feel engineered, not decorated."
+      },
+      {
+        "title": "One accent per brand",
+        "body": "Culterio is ember #F97316. Each subbrand carries exactly one signature accent — never two brands' colors on one surface. The accent is the thread that ties the system."
+      },
+      {
+        "title": "Zero decoration",
+        "body": "No decorative borders, no gradients for looks, no shadows purely aesthetic. Glows are reserved for live system state. If an element has no function, it has no place."
+      },
+      {
+        "title": "Functional motion",
+        "body": "Animation confirms an action or reveals state. A blinking cursor says the system is listening. A status dot glow says a service is alive. Nothing animates just to look alive."
+      }
+    ],
+    "practice": {
+      "title": "Brand in Practice — Live CLI",
+      "window": "culterio-cli — 80x24",
+      "lines": [
+        "$ culterio status",
+        "ferma  online  example.invalid",
+        "vatra  online  example.invalid",
+        "cuget  online  example.invalid",
+        "git  online  example.invalid",
+        "studio  desktop  local only",
+        "services: 4 online / 1 desktop / 0 errors   exit 0"
+      ]
+    },
+    "logos": [],
+    "extra": [
+      {
+        "heading": "Typography — Terminal Prompts — Signature Glyphs",
+        "rows": [
+          [
+            "$",
+            "culterio status --all",
+            "shell command"
+          ],
+          [
+            ">",
+            "Initializing Cuget Pro...",
+            "process"
+          ],
+          [
+            "⎿",
+            "Connected to example.invalid",
+            "nested output"
+          ]
+        ]
+      },
+      {
+        "heading": "Principles section label",
+        "lines": [
+          "Design Principles — Blueprint"
+        ]
+      },
+      {
+        "heading": "Ecosystem Map",
+        "center": [
+          "Culterio.",
+          "parent brand"
+        ],
+        "columns": [
+          "name",
+          "description",
+          "code"
+        ],
+        "rows": [
+          [
+            "Ferma",
+            "Farm Management",
+            "FMS"
+          ],
+          [
+            "Vatra",
+            "Personal hub · reference",
+            "HUB"
+          ],
+          [
+            "Cuget Pro",
+            "AI memory",
+            "MEM"
+          ],
+          [
+            "Studio",
+            "FS25 map toolkit",
+            "STU"
+          ],
+          [
+            "John Adrian",
+            "Personal brand",
+            "JA"
+          ],
+          [
+            "Git",
+            "Use the public product name consistently.",
+            "GIT"
+          ]
+        ]
+      },
+      {
+        "heading": "Footer",
+        "lines": [
+          "Culterio.",
+          "Brand System v3.0 — July 2026",
+          "Parent Brand Profile · Blueprint"
+        ]
+      },
+      {
+        "heading": "Page meta",
+        "lines": [
+          "Culterio. — Parent Brand Profile",
+          "Brand profile for Culterio. — the parent umbrella brand. Blueprint master: dark canvas, Plus Jakarta Sans, ember signature."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "vatra",
+    "tokens": "tokens-vatra.json",
+    "name": "Vatra",
+    "tagline": "Your digital hearth.",
+    "status": null,
+    "tags": [
+      "Personal Hub",
+      "Blueprint Reference",
+      "Cobalt + ember"
+    ],
+    "identity": [
+      {
+        "label": "Type",
+        "value": "Personal hub / dashboard",
+        "note": "· Neural Orchestrator"
+      },
+      {
+        "label": "Role",
+        "value": "The living reference of the Blueprint master",
+        "note": null
+      },
+      {
+        "label": "Domain",
+        "value": "example.invalid",
+        "note": null
+      },
+      {
+        "label": "Source",
+        "value": "a consuming app",
+        "note": "Plus Jakarta Sans · dark canvas · cobalt + ember"
+      },
+      {
+        "label": "Signature",
+        "value": "Cobalt #004494 + Ember #F97316",
+        "note": null
+      },
+      {
+        "label": "Voice",
+        "value": "Warm, personal, intimate. A digital home.",
+        "note": null
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#004494",
+        "name": "Cobalt — Signature",
+        "role": "Actions, active nav, headers."
+      },
+      {
+        "hex": "#5B9DFF",
+        "name": "Cobalt Light",
+        "role": "Names & text on dark canvas."
+      },
+      {
+        "hex": "#F97316",
+        "name": "Ember — Warm",
+        "role": "Counterpoint accent, highlights."
+      },
+      {
+        "hex": "#0B1220",
+        "name": "Void — Canvas",
+        "role": "The dark ground."
+      },
+      {
+        "hex": "#10B981",
+        "name": "Emerald — Success",
+        "role": "Online, live, confirmed."
+      },
+      {
+        "hex": "#F8FAFC",
+        "name": "Ink — Text",
+        "role": "Body copy, headings."
+      }
+    ],
+    "typography": [
+      {
+        "role": "Display",
+        "label": "Display — Plus Jakarta Sans 800",
+        "family": "Plus Jakarta Sans",
+        "weight": "800 ExtraBold",
+        "tracking": "-0.04em",
+        "color": "Cobalt #5B9DFF",
+        "sample": "Vatra"
+      },
+      {
+        "role": "Data & Code",
+        "label": "Data & Code — JetBrains Mono",
+        "family": "JetBrains Mono",
+        "sample": null,
+        "code": "const vatra = {\n  role: \"reference\",\n  accent: \"#004494\", // cobalt\n  warm: \"#F97316\", // ember\n  calls: 47_000, // per day\n};"
+      }
+    ],
+    "principles": [
+      {
+        "title": "The reference",
+        "body": "Vatra is where Blueprint is defined. When any Culterio surface is unsure how bold, how big, how dark — open a consuming app. It is the source of truth in pixels."
+      },
+      {
+        "title": "Warm, not cold",
+        "body": "A digital hearth, not a control panel. Cobalt gives it structure; ember gives it warmth. Personal, intimate — it greets you by name."
+      },
+      {
+        "title": "Orchestrator",
+        "body": "Vatra is the nervous system — it sees the whole ecosystem, routes work, holds status. Data-dense but never noisy. Every pixel earns its place."
+      },
+      {
+        "title": "Cobalt + ember only",
+        "body": "Two accents, no more. Cobalt for primary and structure, ember for the warm highlight. Never a third color on the same surface."
+      }
+    ],
+    "practice": {
+      "title": "Brand in Practice — Orchestrator",
+      "window": "vatra — orchestrator — 80x24",
+      "lines": [
+        "$ vatra",
+        "› orchestrate ecosystem",
+        "  ● 10 produse · 99.4% uptime",
+        "  47k calls/d · queue 0",
+        "━ Bună ziua, John. ◆"
+      ]
+    },
+    "logos": [],
+    "extra": [
+      {
+        "heading": "Footer",
+        "lines": [
+          "Vatra",
+          "Brand System v3.0 — July 2026",
+          "Sub-brand Profile · Blueprint reference · under Culterio."
+        ]
+      },
+      {
+        "heading": "Page meta",
+        "lines": [
+          "Vatra — Sub-brand Profile",
+          "Brand profile for Vatra — personal hub & the living reference of the Blueprint master. Cobalt + ember on dark canvas. "
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cuget-pro",
+    "tokens": "tokens-cuget-pro.json",
+    "name": "Cuget Pro",
+    "tagline": "It remembers, so you don't have to.",
+    "status": "Live · Production",
+    "tags": [
+      "AI Memory",
+      "Persistent Recall"
+    ],
+    "identity": [
+      {
+        "label": "Type",
+        "value": "AI memory product",
+        "note": "· persistent recall layer"
+      },
+      {
+        "label": "Domain",
+        "value": "example.invalid",
+        "note": null
+      },
+      {
+        "label": "Status",
+        "value": "Live in production",
+        "note": ""
+      },
+      {
+        "label": "Signature",
+        "value": "Violet #8B5CF6 — memory / intelligence",
+        "note": null
+      },
+      {
+        "label": "Naming",
+        "value": "\"Cuget Pro\" — capital C + P.",
+        "note": "never \"cuget\" / \"Cuget\" except in URL paths and code."
+      },
+      {
+        "label": "Voice",
+        "value": "Sharp, memory-first, quietly intelligent.",
+        "note": null
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#8B5CF6",
+        "name": "Violet — Signature",
+        "role": "Memory, intelligence, recall."
+      },
+      {
+        "hex": "#A78BFA",
+        "name": "Violet Light",
+        "role": "Names & text on dark canvas."
+      },
+      {
+        "hex": "#0B1220",
+        "name": "Void — Canvas",
+        "role": "The dark ground."
+      },
+      {
+        "hex": "#5B9DFF",
+        "name": "Cobalt — Secondary",
+        "role": "Links, data accents."
+      },
+      {
+        "hex": "#10B981",
+        "name": "Emerald — Success",
+        "role": "Stored, confirmed, live."
+      },
+      {
+        "hex": "#F8FAFC",
+        "name": "Ink — Text",
+        "role": "Body copy, headings."
+      }
+    ],
+    "typography": [
+      {
+        "role": "Display",
+        "label": "Display — Plus Jakarta Sans 800",
+        "family": "Plus Jakarta Sans",
+        "weight": "800 ExtraBold",
+        "color": "Violet #A78BFA",
+        "sample": "Cuget Pro"
+      },
+      {
+        "role": "Data & Code",
+        "label": "Data & Code — JetBrains Mono",
+        "family": "JetBrains Mono",
+        "sample": null,
+        "code": "const cuget = {\n  product: \"Cuget Pro\",\n  accent: \"#8B5CF6\", // violet\n  memories: 2_233,\n};"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Memory-first",
+        "body": "The product IS recall. Everything visual serves the idea that nothing is forgotten — timelines, tiers, graphs. Data-dense, quietly intelligent."
+      },
+      {
+        "title": "Violet, one accent",
+        "body": "Violet signals memory and intelligence — distinct from the cobalt parent, still in the cool family. One accent per surface; cobalt only as a quiet secondary for data."
+      },
+      {
+        "title": "Blueprint skeleton",
+        "body": "Same font, same dark canvas, same structure as every Culterio surface. Cuget Pro is unmistakably part of the family — it just remembers."
+      }
+    ],
+    "practice": {
+      "title": "Brand in Practice — Recall",
+      "window": "cuget — recall — 80x24",
+      "lines": [
+        "$ cuget recall \"brand system decision\"",
+        "› searching 2 233 memories…",
+        "  ● hit · Blueprint v3.0 · 0.4s",
+        "  ● hit · accents reconciled · 0.4s",
+        "━ 3 memories · it remembered ◆"
+      ]
+    },
+    "logos": [],
+    "extra": [
+      {
+        "heading": "Footer",
+        "lines": [
+          "Cuget Pro",
+          "Brand System v3.0 — July 2026",
+          "Sub-brand Profile · Blueprint · under Culterio."
+        ]
+      },
+      {
+        "heading": "Page meta",
+        "lines": [
+          "Cuget Pro — Sub-brand Profile",
+          "Brand profile for Cuget Pro — the AI memory product. Violet signature on the Blueprint dark canvas. "
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ferma",
+    "tokens": "tokens-ferma.json",
+    "name": "Ferma",
+    "tagline": "Calm precision for modern farming.",
+    "status": null,
+    "tags": [
+      "Farm Management",
+      "Only Light Brand",
+      "Agricultural"
+    ],
+    "identity": [
+      {
+        "label": "Type",
+        "value": "Farm platform",
+        "note": null
+      },
+      {
+        "label": "Domain",
+        "value": "example.invalid",
+        "note": null
+      },
+      {
+        "label": "Theme",
+        "value": "Light",
+        "note": "— the ONLY light Culterio brand. It serves farmers, not developers."
+      },
+      {
+        "label": "Signature",
+        "value": "Forest #2D5016 + Gold #D4A017",
+        "note": null
+      },
+      {
+        "label": "Base",
+        "value": "Warm white #F9F9F6",
+        "note": "Manrope (headings) + Inter (body) — sanctioned exception · light surfaces"
+      },
+      {
+        "label": "Domain focus",
+        "value": "Parcels · agronomy · APIA compliance · Romanian ag",
+        "note": null
+      },
+      {
+        "label": "Voice",
+        "value": "Calm, knowledgeable, agricultural. Respects the land.",
+        "note": null
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#2D5016",
+        "name": "Forest — Signature",
+        "role": "Primary green, actions."
+      },
+      {
+        "hex": "#173B1E",
+        "name": "Deep Forest",
+        "role": "Active, borders, depth."
+      },
+      {
+        "hex": "#D4A017",
+        "name": "Gold — Warm",
+        "role": "Harvest, warmth, highlights."
+      },
+      {
+        "hex": "#F9F9F6",
+        "name": "Paper — Base",
+        "role": "Warm white canvas."
+      },
+      {
+        "hex": "#10B981",
+        "name": "Emerald — Growing",
+        "role": "Healthy crop, success."
+      },
+      {
+        "hex": "#1A1C1B",
+        "name": "Ink — Text",
+        "role": "Body copy on light."
+      }
+    ],
+    "typography": [
+      {
+        "role": "Headings",
+        "label": "Headings — Manrope 800 (sanctioned exception)",
+        "family": "Manrope",
+        "weight": "800 ExtraBold",
+        "color": "Forest #2D5016",
+        "sample": "Ferma"
+      },
+      {
+        "role": "Body",
+        "label": "Body — Inter",
+        "family": "Inter",
+        "weight": "400–700",
+        "ratified": "2026-07-16 · v3.5",
+        "sample": "Parcele, agronomie, tratamente, APIA — date dense, citite calm. Inter poartă corpul textului în toată platforma."
+      },
+      {
+        "role": "Data & Code",
+        "label": "Data & Code — JetBrains Mono",
+        "family": "JetBrains Mono",
+        "sample": null,
+        "code": "const ferma = {\n  theme: \"light\", // the exception\n  accent: \"#2D5016\", // forest\n  warm: \"#D4A017\", // gold\n  parcele: 128,\n};"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Light, for the land",
+        "body": "Ferma is the only light-theme Culterio brand. Farmers work in daylight, in fields, on phones under sun. Warm white, not dark navy. This is intentional."
+      },
+      {
+        "title": "Green + gold",
+        "body": "Forest #2D5016 for the crop, gold for the harvest. The palette is the land — no blue, no violet. It looks like agriculture because it is."
+      },
+      {
+        "title": "Calm precision",
+        "body": "Data-dense but never anxious. Parcels, agronomy, subsidies — serious tools presented calmly. Respect the farmer's time and the land's cycle."
+      },
+      {
+        "title": "Same skeleton, own voice",
+        "body": "Light surfaces, same spacing grid, same bold structure — Ferma is family. Type and radius are its sanctioned exceptions: Manrope + Inter and a tighter 4/6/8/12 radius, for data-dense farm screens. Calm Precision."
+      }
+    ],
+    "practice": null,
+    "logos": [
+      {
+        "file": "assets/logo/ferma-lockup.svg",
+        "caption": "Ferma lockup"
+      },
+      {
+        "file": "assets/logo/ferma-lockup-white.svg",
+        "caption": "Ferma lockup on dark"
+      },
+      {
+        "file": "assets/logo/ferma-emblem.svg",
+        "caption": "Ferma emblem"
+      },
+      {
+        "file": "assets/logo/ferma-favicon.svg",
+        "caption": "Ferma app icon"
+      }
+    ],
+    "extra": [
+      {
+        "heading": "Logo — Emblem Lockup (ratified 2026-07-16)",
+        "lines": [
+          "Emblema C-brazde vine din produs (splash, landing, favicon) — ratificată, nu inventată. Text: Manrope 800, −0.03em. Singurul sub-brand cu emblemă. Set complet: assets/logo/"
+        ],
+        "href": "assets/logo/index.html"
+      },
+      {
+        "heading": "Crop Status — Semantic Colors",
+        "columns": [
+          "label",
+          "hex"
+        ],
+        "rows": [
+          [
+            "nesemănat",
+            "#6B7280"
+          ],
+          [
+            "semănat",
+            "#D4A017"
+          ],
+          [
+            "în creștere",
+            "#22C55E"
+          ],
+          [
+            "înflorire",
+            "#10B981"
+          ],
+          [
+            "recoltat",
+            "#374151"
+          ],
+          [
+            "problemă",
+            "#BA1A1A"
+          ]
+        ]
+      },
+      {
+        "heading": "Health Badges — Pastel Status",
+        "columns": [
+          "label",
+          "background",
+          "text"
+        ],
+        "rows": [
+          [
+            "excellent",
+            "#C3EDC3",
+            "#173B1E"
+          ],
+          [
+            "optimal",
+            "#CEE5FF",
+            "#003758"
+          ],
+          [
+            "monitoring",
+            "#FED0C1",
+            "#79564B"
+          ],
+          [
+            "critical",
+            "#FFDAD6",
+            "#BA1A1A"
+          ]
+        ],
+        "lines": [
+          "Pastel badges indicate field health. Use dark ink on pastel, never white."
+        ]
+      },
+      {
+        "heading": "Footer",
+        "lines": [
+          "Ferma",
+          "Brand System v3.6 — July 2026",
+          "Sub-brand Profile · Calm Precision (light) · under Culterio."
+        ]
+      },
+      {
+        "heading": "Page meta",
+        "lines": [
+          "Ferma — Sub-brand Profile",
+          "Brand profile for Ferma — Culterio Ferma, the farm platform (example.invalid). The sole light-theme Culterio brand: forest green + gold, for farmers. Calm Precision system — Manrope + Inter (sanctioned exception)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "studio",
+    "tokens": "tokens-studio.json",
+    "name": "Studio",
+    "tagline": "Your workshop.",
+    "status": null,
+    "tags": [
+      "Culterio Studio",
+      "Tauri Desktop",
+      "FS25 Map Dev"
+    ],
+    "identity": [
+      {
+        "label": "Type",
+        "value": "Desktop toolkit",
+        "note": "· FS25 map development"
+      },
+      {
+        "label": "Full name",
+        "value": "Culterio Studio",
+        "note": null
+      },
+      {
+        "label": "Platform",
+        "value": "Tauri v2 desktop",
+        "note": "(Rust + React)"
+      },
+      {
+        "label": "Signature",
+        "value": "Forest #2D5016 + Gold #D4A017",
+        "note": null
+      },
+      {
+        "label": "Why green",
+        "value": "It builds farm maps.",
+        "note": "agricultural domain → agricultural palette, on the dark canvas."
+      },
+      {
+        "label": "Domain",
+        "value": "Desktop app",
+        "note": "(no public domain)"
+      },
+      {
+        "label": "Voice",
+        "value": "Developer-focused, tool-oriented. Sharp.",
+        "note": null
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#2D5016",
+        "name": "Forest — Signature",
+        "role": "Primary green, actions."
+      },
+      {
+        "hex": "#7FB985",
+        "name": "Forest Light",
+        "role": "Names & text on dark canvas."
+      },
+      {
+        "hex": "#E8B84B",
+        "name": "Gold — Warm",
+        "role": "Highlights, map markers."
+      },
+      {
+        "hex": "#0B1220",
+        "name": "Void — Canvas",
+        "role": "The dark editor ground."
+      },
+      {
+        "hex": "#10B981",
+        "name": "Emerald — Success",
+        "role": "Build passed, merged."
+      },
+      {
+        "hex": "#F8FAFC",
+        "name": "Ink — Text",
+        "role": "Body copy, headings."
+      }
+    ],
+    "typography": [
+      {
+        "role": "Display",
+        "label": "Display — Plus Jakarta Sans 800",
+        "family": "Plus Jakarta Sans",
+        "weight": "800 ExtraBold",
+        "color": "Forest #7FB985",
+        "sample": "Studio"
+      },
+      {
+        "role": "Data & Code",
+        "label": "Data & Code — JetBrains Mono",
+        "family": "JetBrains Mono",
+        "sample": null,
+        "code": "const studio = {\n  platform: \"tauri-v2\",\n  domain: \"fs25-maps\",\n  accent: \"#2D5016\", // forest\n  symbols: 457,\n};"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Green, because maps",
+        "body": "Studio builds agricultural maps. It shares Ferma's forest + gold — the land palette — but on the dark editor canvas a developer lives in."
+      },
+      {
+        "title": "Tool, not toy",
+        "body": "Sharp, developer-focused, dense. Parsers, symbols, terrain bakes. The interface is a workshop bench — everything within reach, nothing precious."
+      },
+      {
+        "title": "Dark by default",
+        "body": "Unlike Ferma, Studio is dark — it's a desktop dev tool, used for hours in focus. Same Blueprint skeleton, agricultural accent, developer's canvas."
+      },
+      {
+        "title": "Same family",
+        "body": "Plus Jakarta Sans, same spacing, same radius. Studio is unmistakably Culterio — a green tool in a blue-and-violet family, by design."
+      }
+    ],
+    "practice": {
+      "title": "Brand in Practice — Build",
+      "window": "studio — build — 80x24",
+      "lines": [
+        "$ studio build --map sample-valley",
+        "› parsing KML · 42 fields",
+        "  ● terrain baked · 250 ha",
+        "  ● 457 symbols · heightmap ok",
+        "━ build passed · exit 0"
+      ]
+    },
+    "logos": [],
+    "extra": [
+      {
+        "heading": "Footer",
+        "lines": [
+          "Studio",
+          "Brand System v3.0 — July 2026",
+          "Sub-brand Profile · Blueprint · under Culterio."
+        ]
+      },
+      {
+        "heading": "Page meta",
+        "lines": [
+          "Studio — Sub-brand Profile",
+          "Brand profile for Culterio Studio — Tauri desktop toolkit for FS25 map development. Blueprint dark canvas, agricultural forest green + gold."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "john-adrian",
+    "tokens": "tokens-john-adrian.json",
+    "name": "John Adrian.",
+    "tagline": "Building tools for the land and the mind.",
+    "status": null,
+    "tags": [
+      "Product Designer",
+      "Developer",
+      "Agri-Tech Founder"
+    ],
+    "identity": [
+      {
+        "label": "Type",
+        "value": "Personal brand · portfolio",
+        "note": null
+      },
+      {
+        "label": "Title",
+        "value": "Product Designer & Agri-Tech Founder",
+        "note": null
+      },
+      {
+        "label": "Roles",
+        "value": [
+          "UX/UI Designer",
+          "Developer",
+          "Agri-Tech Founder"
+        ],
+        "note": null
+      },
+      {
+        "label": "Domain",
+        "value": "johnadrian.work",
+        "note": "Canonical personal-brand domain."
+      },
+      {
+        "label": "Signature",
+        "value": "Cobalt + Ember · same family as Vatra",
+        "note": null
+      },
+      {
+        "label": "Themes",
+        "value": "Light (cream) + Dark",
+        "note": "— toggle above, both first-class"
+      },
+      {
+        "label": "Voice",
+        "value": "Thoughtful, research-driven, design-focused. Human.",
+        "note": null
+      }
+    ],
+    "palette": [
+      {
+        "hex": "#004494",
+        "name": "Cobalt — Signature",
+        "role": "Primary, links, structure."
+      },
+      {
+        "hex": "#F97316",
+        "name": "Ember — Warm",
+        "role": "Accent, personality."
+      },
+      {
+        "hex": "#FAF6EF",
+        "name": "Cream — Light base",
+        "role": "Warm paper canvas."
+      },
+      {
+        "hex": "#0B1220",
+        "name": "Navy — Dark base",
+        "role": "Shared Blueprint ground."
+      },
+      {
+        "hex": "#E9F0FC",
+        "name": "Sky — Cobalt tint",
+        "role": "Section ground (pastel)."
+      },
+      {
+        "hex": "#FCEEE0",
+        "name": "Peach — Ember tint",
+        "role": "Section ground (pastel)."
+      }
+    ],
+    "typography": [
+      {
+        "role": "Display",
+        "family": "Geist",
+        "weight": "800",
+        "tracking": "-0.04em",
+        "sample": "John Adrian"
+      },
+      {
+        "role": "Body",
+        "family": "Plus Jakarta Sans",
+        "sample": "Editorial, generous, human. Geist for display gives it a modern engineered edge; Plus Jakarta Sans carries the body — the same face as the whole Culterio family."
+      },
+      {
+        "role": "Mono",
+        "family": "JetBrains Mono",
+        "sample": null
+      }
+    ],
+    "principles": [
+      {
+        "title": "Designer who ships",
+        "body": "Product designer AND developer AND founder. The portfolio proves it — research, design, and working code, not just mockups."
+      },
+      {
+        "title": "Light and dark, both first-class",
+        "body": "Not a dark theme with a light afterthought. Both are designed — warm cream by day, deep navy by night. Toggle it above."
+      },
+      {
+        "title": "Family, personalized",
+        "body": "Cobalt + ember — the same signature as Vatra. The personal brand sits inside Culterio, using the Blueprint design language."
+      },
+      {
+        "title": "Land and mind",
+        "body": "Agri-tech and AI. The tagline is the thesis — tools for the field and tools for thought, built by the same hands."
+      }
+    ],
+    "practice": null,
+    "logos": [],
+    "extra": [
+      {
+        "heading": "Hero kicker",
+        "lines": [
+          "Personal brand · johnadrian.work"
+        ]
+      },
+      {
+        "heading": "Identity — intro",
+        "lines": [
+          "A designer who ships — and founds.",
+          "Warm, editorial, human. Cobalt + ember using the Blueprint design language, with light and dark. The personal brand lives inside Culterio, not beside it."
+        ]
+      },
+      {
+        "heading": "Color — intro",
+        "lines": [
+          "Cobalt for structure, ember for warmth.",
+          "Warm cream in light, deep navy in dark — the accents hold across both. Section grounds are soft pastels tinted from the two brand colors."
+        ]
+      },
+      {
+        "heading": "Call to action",
+        "lines": [
+          "Visit johnadrian.work →"
+        ],
+        "href": "https://johnadrian.work"
+      },
+      {
+        "heading": "Footer",
+        "lines": [
+          "John Adrian.",
+          "Building tools for the land and the mind.",
+          "Brand System v3.0 — July 2026",
+          "Personal Brand Profile · under Culterio."
+        ]
+      },
+      {
+        "heading": "Page meta",
+        "lines": [
+          "John Adrian — Personal Brand Profile",
+          "Personal brand profile for John Adrian — Product Designer, Developer, Agri-Tech Founder. Editorial, warm, light + dark. Cobalt + ember. johnadrian.work."
+        ]
+      }
+    ]
+  }
+]

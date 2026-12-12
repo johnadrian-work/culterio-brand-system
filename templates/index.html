@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Templates | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio Blueprint templates — page starter, component kit, print-ready card & letterhead." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#5B9DFF;--ember:#F97316;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;--max:1000px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}.crumb-in .sep{color:var(--faint);}.crumb-in .cur{color:var(--acc);}
+
+    .hero{padding:72px 0 44px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    .h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:52ch;}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:44px 0;}
+    @media(max-width:760px){.grid{grid-template-columns:1fr;}}
+    .tcard{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:210px;transition:transform .18s,border-color .18s;border-top:4px solid var(--tc,var(--acc));}
+    .tcard:hover{transform:translateY(-4px);border-color:var(--tc,var(--acc));}
+    .tcard .ic{font-size:26px;}
+    .tcard .t{font-weight:800;font-size:22px;letter-spacing:-0.03em;color:var(--tc,var(--acc));}
+    .tcard .d{font-size:13.5px;color:var(--muted);flex:1;}
+    .tcard .go{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--tc,var(--acc));display:inline-flex;align-items:center;gap:6px;}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}.fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}.fnav a{color:var(--muted);}.fnav a:hover{color:var(--acc);}
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in"><span style="color:var(--acc)">$</span><a href="../index.html">brand-system</a><span class="sep">/</span><span class="cur">templates</span></div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Templates</p>
+      <h1 class="h1">Start on brand.</h1>
+      <p class="lead">Copy-paste starting points — every one already Blueprint. Set one <code style="font-family:var(--mono);font-size:.85em;color:var(--acc)">--acc</code> and you're on-brand.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="grid">
+      <a class="tcard" style="--tc:#5B9DFF" href="starter.html">
+        <span class="ic">🗔</span><span class="t">Page Starter</span>
+        <span class="d">Blank Blueprint page — topbar, hero, cards, footer, back-to-top. Copy, set the accent, replace content.</span>
+        <span class="go">Open →</span>
+      </a>
+      <a class="tcard" style="--tc:#A78BFA" href="components.html">
+        <span class="ic">🧩</span><span class="t">Component Kit</span>
+        <span class="d">Buttons, cards, inputs, status dots, badges, tables. Accent-driven — tap a swatch to re-skin per brand.</span>
+        <span class="go">Open →</span>
+      </a>
+      <a class="tcard" style="--tc:#F97316" href="print.html">
+        <span class="ic">🖨</span><span class="t">Print</span>
+        <span class="d">Business card (85×55mm) + A4 letterhead. Print-ready — export to PDF at real size.</span>
+        <span class="go">Open →</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Templates</div>
+      <nav class="fnav"><a href="../index.html">← Brand Hub</a><a href="../projections.html">Projections →</a></nav>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;width:60px;height:60px;border-radius:9999px;cursor:pointer;background:var(--card);color:var(--acc);border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .25s,transform .25s,background .2s,color .2s;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc);color:#fff;transform:translateY(-3px);}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}window.addEventListener('scroll',s,{passive:true});s();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+/* Culterio. Brand System — generated from tokens/ · v3.12.0
+   DO NOT EDIT — run: node build/build-css.mjs
+   All brands: switch with [data-brand] on <html>/<body> */
+
+
+:root {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-background-sunken: #1E293B;
+  --brand-foreground: #F8FAFC;
+  --brand-foreground-muted: #94A3B8;
+  --brand-accent: #F97316;
+  --brand-accent-hover: #EA580C;
+  --brand-accent-on-dark: #FB923C;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: #1E293B;
+  --brand-border-subtle: #162135;
+  --brand-ring: #F97316;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+[data-brand="chronicle"] {
+  --brand-color-paper-50: #F7F5EF;
+  --brand-color-paper-100: #F1EEE6;
+  --brand-color-paper-200: #E6E2D6;
+  --brand-color-paper-300: #DCD8CB;
+  --brand-color-paper-400: #CFCABB;
+  --brand-color-ink-400: #8A877F;
+  --brand-color-ink-500: #6B6B6B;
+  --brand-color-ink-700: #333333;
+  --brand-color-ink-900: #111111;
+  --brand-color-signal-100: #FDE3C2;
+  --brand-color-signal-300: #F9B45E;
+  --brand-color-signal-500: #F5931E;
+  --brand-color-signal-600: #E07F0A;
+  --brand-color-signal-700: #B86400;
+  --brand-color-data-100: #D6E5FB;
+  --brand-color-data-200: #A9C7F7;
+  --brand-color-data-400: #5B8EEB;
+  --brand-color-data-500: #1D5BD8;
+  --brand-color-data-700: #0F3C9E;
+  --brand-color-alert-500: #E5332A;
+  --brand-color-alert-700: #B3241D;
+  --brand-color-violet-500: #7B2FE0;
+  --brand-color-green-500: #1DB954;
+  --brand-color-plum-500: #4A1030;
+  --brand-background: #F1EEE6;
+  --brand-background-secondary: #F7F5EF;
+  --brand-background-sunken: #E6E2D6;
+  --brand-foreground: #111111;
+  --brand-foreground-secondary: #333333;
+  --brand-foreground-muted: #6B6B6B;
+  --brand-foreground-inverse: #F7F5EF;
+  --brand-primary: #1D5BD8;
+  --brand-accent: #F5931E;
+  --brand-accent-hover: #E07F0A;
+  --brand-accent-soft: #FDE3C2;
+  --brand-on-accent: #111111;
+  --brand-highlight: #F5931E;
+  --brand-success: #1DB954;
+  --brand-error: #E5332A;
+  --brand-warning: #F5931E;
+  --brand-info: #1D5BD8;
+  --brand-border: #DCD8CB;
+  --brand-border-subtle: #E6E2D6;
+  --brand-divider: #D6D2C6;
+  --brand-ring: #1D5BD8;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --brand-radius-none: 0px;
+  --brand-radius-sm: 2px;
+  --brand-radius-badge: 6px;
+}
+
+[data-brand="cuget-pro"] {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-background-sunken: #1E293B;
+  --brand-foreground: #F8FAFC;
+  --brand-foreground-muted: #94A3B8;
+  --brand-accent: #8B5CF6;
+  --brand-accent-hover: #7C3AED;
+  --brand-accent-on-dark: #A78BFA;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: #1E293B;
+  --brand-border-subtle: #162135;
+  --brand-ring: #8B5CF6;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+[data-brand="culterio"] {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-background-sunken: #1E293B;
+  --brand-foreground: #F8FAFC;
+  --brand-foreground-muted: #94A3B8;
+  --brand-accent: #F97316;
+  --brand-accent-hover: #EA580C;
+  --brand-accent-on-dark: #FB923C;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: #1E293B;
+  --brand-border-subtle: #162135;
+  --brand-ring: #F97316;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+[data-brand="ferma"] {
+  --brand-surface0: #FFFFFF;
+  --brand-surface1: #F9F9F6;
+  --brand-surface2: #F4F4F1;
+  --brand-surface3: #EEEEEB;
+  --brand-background: #F9F9F6;
+  --brand-foreground: #1A1C1B;
+  --brand-foreground-secondary: #424841;
+  --brand-foreground-muted: #5F665D;
+  --brand-foreground-inverse: #F9F9F6;
+  --brand-primary: #173B1E;
+  --brand-primary-hover: #2E5233;
+  --brand-accent: #2D5016;
+  --brand-accent-hover: #2E5233;
+  --brand-accent-soft: #E2F0E3;
+  --brand-accent-warm: #D4A017;
+  --brand-success: #10B981;
+  --brand-success-bg: #ECFDF5;
+  --brand-success-border: #A7F3D0;
+  --brand-error: #BA1A1A;
+  --brand-error-bg: #FEF2F2;
+  --brand-error-border: #FECACA;
+  --brand-warning: #F59E0B;
+  --brand-warning-ink: #8A6A0F;
+  --brand-warning-bg: #FFFBEB;
+  --brand-warning-border: #FDE68A;
+  --brand-on-amber: #173B1E;
+  --brand-info: #003758;
+  --brand-info-bg: #EFF6FF;
+  --brand-info-border: #BFDBFE;
+  --brand-monitoring: #79564B;
+  --brand-border: #E5E5E2;
+  --brand-border-hover: #D0D0CC;
+  --brand-border-active: #173B1E;
+  --brand-ring: #3D6B42;
+  --brand-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Manrope', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Inter', system-ui, sans-serif;
+  --brand-radius-sm: 4px;
+  --brand-radius-md: 6px;
+  --brand-radius-lg: 8px;
+  --brand-radius-xl: 12px;
+}
+
+[data-brand="john-adrian"] {
+  --brand-background: #FAF6EF;
+  --brand-background-secondary: #F6EFE2;
+  --brand-card: #FFFFFF;
+  --brand-foreground: #0F172A;
+  --brand-foreground-soft: #334155;
+  --brand-foreground-muted: #64748B;
+  --brand-accent: #004494;
+  --brand-accent-hover: #003A78;
+  --brand-accent-warm: #F97316;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: rgba(15,23,42,0.10);
+  --brand-ring: #004494;
+  --brand-block-cream: #F6EFE2;
+  --brand-block-sky: #E9F0FC;
+  --brand-block-peach: #FCEEE0;
+  --brand-block-mist: #EEF2F6;
+  --brand-font-display: 'Geist', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+[data-brand="john-adrian"][data-theme="dark"] {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-card: #11192B;
+  --brand-foreground: #F8FAFC;
+  --brand-accent: #5B9DFF;
+  --brand-accent-warm: #FB923C;
+  --brand-border: rgba(255,255,255,0.10);
+  --brand-block-sky: #0E1A2E;
+  --brand-block-peach: #1E1710;
+}
+
+[data-brand="studio"] {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-background-sunken: #1E293B;
+  --brand-foreground: #F8FAFC;
+  --brand-foreground-muted: #94A3B8;
+  --brand-accent: #2D5016;
+  --brand-accent-hover: #173B1E;
+  --brand-accent-on-dark: #8AB88E;
+  --brand-accent-warm: #E8B84B;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: #1E293B;
+  --brand-border-subtle: #162135;
+  --brand-ring: #5A8C5F;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+[data-brand="vatra-v7"] {
+
+}
+
+[data-brand="vatra"] {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-background-sunken: #1E293B;
+  --brand-surface-frost: rgba(11,18,32,0.62);
+  --brand-foreground: #F8FAFC;
+  --brand-foreground-muted: #94A3B8;
+  --brand-accent: #004494;
+  --brand-accent-hover: #003A78;
+  --brand-accent-on-dark: #5B9DFF;
+  --brand-accent-warm: #F97316;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: #1E293B;
+  --brand-border-subtle: #162135;
+  --brand-ring: #5B9DFF;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}

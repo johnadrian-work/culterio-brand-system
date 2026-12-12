@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ▸ STARTER: copy this file, set --acc to your brand, replace content. That's it. -->
+  <title>Page Title | Culterio.</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Blueprint page starter — copy, set --acc, build." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      /* ── canvas (Blueprint dark — Ferma/John Adrian would flip these to light) ── */
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+
+      /* ══════════════════════════════════════════════════════════════
+         CHANGE ONE LINE per brand:
+         Culterio ember  --acc:#F97316; --acc-ink:#0B1220;
+         Vatra cobalt    --acc:#5B9DFF; --acc-ink:#0B1220;
+         Cuget violet    --acc:#A78BFA; --acc-ink:#0B1220;
+         Ferma/Studio    --acc:#7FB985; --acc-ink:#0B1220;
+         ══════════════════════════════════════════════════════════════ */
+      --acc:#5B9DFF;--acc-ink:#0B1220;
+
+      --success:#10B981;--warning:#F59E0B;--error:#EF4444;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:1000px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:52px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    /* ── topbar ── */
+    .top{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .top-in{max-width:var(--max);margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .brand{font-weight:800;font-size:15px;letter-spacing:-0.02em;}
+    .brand .dot{color:var(--acc);}
+    .top-in nav{display:flex;gap:18px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .top-in nav a:hover{color:var(--acc);}
+
+    /* ── hero ── */
+    .hero{padding:80px 0 48px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:52ch;margin-bottom:26px;}
+    .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:12px 22px;border-radius:9999px;background:var(--acc);color:var(--acc-ink);cursor:pointer;transition:transform .15s;}
+    .btn:hover{transform:translateY(-2px);}
+
+    /* ── section label ── */
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    /* ── card grid ── */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+    @media(max-width:760px){.grid{grid-template-columns:1fr;}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;transition:transform .18s,border-color .18s;}
+    .card:hover{transform:translateY(-3px);border-color:var(--acc);}
+    .card h3{font-weight:800;font-size:18px;letter-spacing:-0.02em;margin-bottom:6px;}
+    .card p{font-size:13.5px;color:var(--muted);}
+
+    /* ── footer ── */
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:30px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .foot .b{font-weight:800;font-size:16px;}.foot .b .dot{color:var(--acc);}
+    .foot .m{font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    @media(max-width:700px){section{padding:40px 0;}}
+  </style>
+</head>
+<body>
+
+  <!-- ▸ TOPBAR -->
+  <div class="top">
+    <div class="top-in">
+      <div class="brand">Brand<span class="dot">.</span></div>
+      <nav><a href="#">Link</a><a href="#">Link</a><a href="#">Link</a></nav>
+    </div>
+  </div>
+
+  <!-- ▸ HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Eyebrow / kicker</p>
+      <h1>Big bold headline<br>goes here.</h1>
+      <p class="lead">A confident lead sentence. Say the thing. This is where the value lands.</p>
+      <a class="btn">Call to action →</a>
+    </div>
+  </section>
+
+  <!-- ▸ CONTENT SECTION -->
+  <section>
+    <div class="wrap">
+      <p class="slabel">Section</p>
+      <div class="grid">
+        <div class="card"><h3>Card one</h3><p>Replace with your content. The card lifts on hover.</p></div>
+        <div class="card"><h3>Card two</h3><p>Everything reads from the tokens above.</p></div>
+        <div class="card"><h3>Card three</h3><p>Change --acc to re-skin per brand.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ▸ FOOTER -->
+  <footer>
+    <div class="foot">
+      <div class="b">Brand<span class="dot">.</span></div>
+      <div class="m">under Culterio. · v3.0 Blueprint</div>
+    </div>
+  </footer>
+
+  <!-- ▸ BACK-TO-TOP (standard on every Culterio page) -->
+  <button id="toTop" aria-label="Sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;width:60px;height:60px;border-radius:9999px;cursor:pointer;background:var(--card);color:var(--acc);border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .25s,transform .25s,background .2s,color .2s;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc);color:#fff;transform:translateY(-3px);}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}window.addEventListener('scroll',s,{passive:true});s();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+
+</body>
+</html>

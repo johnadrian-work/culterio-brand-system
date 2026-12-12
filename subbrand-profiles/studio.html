@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio — Sub-brand Profile</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Brand profile for Culterio Studio — Tauri desktop toolkit for FS25 map development. Blueprint dark canvas, agricultural forest green + gold." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#7FB985;          /* Studio signature — forest green (on-dark) */
+      --acc-true:#2D5016;
+      --acc-soft:rgba(45,80,22,0.20);
+      --acc-glow:rgba(127,185,133,0.22);
+      --warm:#E8B84B;         /* gold */
+      --success:#10B981;--warning:#F59E0B;--error:#EF4444;
+      --cobalt:#5B9DFF;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:960px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:56px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}
+    .crumb-in .sep{color:var(--faint);}
+    .crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:28px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{position:relative;padding:80px 0 64px;text-align:center;border-bottom:1px solid var(--border);overflow:hidden;}
+    .hero-glow{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);width:640px;height:300px;background:radial-gradient(ellipse at center,var(--acc-soft) 0%,transparent 70%);pointer-events:none;}
+    .hero-in{position:relative;z-index:1;}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:24px;}
+    .eyebrow .p{color:var(--acc);margin-right:6px;}
+    .wordmark{font-weight:800;font-size:clamp(56px,12vw,120px);line-height:0.9;letter-spacing:-0.045em;margin-bottom:22px;color:var(--acc);}
+    .tagline{font-size:clamp(15px,2.4vw,20px);font-weight:500;color:var(--ink-2);margin-bottom:32px;}
+    .badges{display:inline-flex;gap:12px;flex-wrap:wrap;justify-content:center;}
+    .badge{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;color:var(--muted);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:6px 12px;}
+    .badge .d{width:6px;height:6px;border-radius:50%;background:var(--acc);}
+    .badge .d.w{background:var(--warm);}
+
+    .idcard{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+    .idhead{background:var(--sunken);padding:12px 18px;display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--border);}
+    .cdot{width:11px;height:11px;border-radius:50%;}
+    .cdot.r{background:#EF4444;}.cdot.y{background:#F59E0B;}.cdot.g{background:#10B981;}
+    .idtitle{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:8px;}
+    .idrow{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:14px 18px;border-bottom:1px solid var(--border);}
+    .idrow:last-child{border-bottom:none;}
+    .idkey{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0.03em;}
+    .idval{font-size:14px;color:var(--ink);}
+    .idval .a{color:var(--acc);}.idval .w{color:var(--warm);}
+    .idval .sm{display:block;margin-top:3px;font-size:12px;color:var(--muted);font-family:var(--mono);}
+
+    .swgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}
+    .sw{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--card);}
+    .swc{height:78px;display:flex;align-items:flex-end;padding:9px 11px;}
+    .swhex{font-family:var(--mono);font-size:11px;font-weight:700;}
+    .swi{padding:10px 12px;}
+    .swn{font-size:13px;font-weight:700;color:var(--ink);}
+    .swr{font-size:11.5px;color:var(--muted);margin-top:1px;}
+
+    .tblocks{display:flex;flex-direction:column;gap:18px;}
+    .tblock{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px 24px;}
+    .tmeta{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;display:flex;align-items:center;gap:8px;}
+    .tmeta::after{content:'';flex:1;height:1px;background:var(--border);}
+    .tdisplay{font-weight:800;font-size:clamp(36px,6vw,56px);line-height:1;letter-spacing:-0.04em;margin-bottom:14px;color:var(--acc);}
+    .tspecs{display:flex;gap:22px;flex-wrap:wrap;font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .tspecs span b{color:var(--ink-2);font-weight:600;}
+    .tmono{font-family:var(--mono);font-size:14px;color:var(--ink-2);line-height:1.7;}
+    .tmono .kw{color:var(--acc);font-weight:700;}.tmono .st{color:var(--success);}.tmono .cm{color:var(--faint);}.tmono .nu{color:var(--warm);}
+
+    .plist{display:flex;flex-direction:column;}
+    .princ{display:grid;grid-template-columns:52px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--border);}
+    .princ:last-child{border-bottom:none;}
+    .pnum{font-family:var(--mono);font-size:26px;font-weight:700;color:var(--faint);line-height:1;}
+    .ptitle{font-size:15px;font-weight:800;color:var(--acc);margin-bottom:6px;letter-spacing:-0.01em;}
+    .pdesc{font-size:13.5px;color:var(--ink-2);line-height:1.6;}
+    .pdesc .a{color:var(--acc);font-weight:600;}.pdesc .w{color:var(--warm);font-weight:600;}
+
+    .term{background:#070C15;border:1px solid var(--border);border-radius:12px;overflow:hidden;font-family:var(--mono);}
+    .tbar{background:var(--sunken);border-bottom:1px solid var(--border);padding:10px 16px;display:flex;align-items:center;gap:8px;}
+    .tdots{display:flex;gap:6px;margin-right:8px;}
+    .td{width:10px;height:10px;border-radius:50%;opacity:0.75;}
+    .td.r{background:#EF4444;}.td.y{background:#F59E0B;}.td.g{background:#10B981;}
+    .ttitle{font-size:11.5px;color:var(--muted);}
+    .tbody{padding:22px 22px 26px;font-size:13.5px;line-height:1.9;}
+    .tpl{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+    .tp{color:var(--acc);font-weight:700;}
+    .tc{color:var(--ink);}
+    .cursor{display:inline-block;width:8px;height:15px;background:var(--acc);margin-left:2px;animation:blink 1.1s step-end infinite;vertical-align:middle;}
+    @keyframes blink{0%,100%{opacity:0.9;}50%{opacity:0;}}
+    .to{color:var(--muted);}.to .g{color:var(--acc);}.to .ok{color:var(--success);}.to .w{color:var(--warm);}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:30px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+    .fbrand{font-weight:800;font-size:17px;color:var(--acc);}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);line-height:1.5;}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}
+    .fnav a:hover{color:var(--acc);}
+
+    @media(max-width:700px){
+      section{padding:44px 0;}
+      .idrow{grid-template-columns:1fr;gap:6px;}
+      .idkey{color:var(--acc);}
+      .foot{flex-direction:column;text-align:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in">
+      <span style="color:var(--acc)">$</span>
+      <a href="../index.html">brand-system</a><span class="sep">/</span>
+      <span>subbrand-profiles</span><span class="sep">/</span>
+      <span class="cur">studio</span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-in wrap">
+      <p class="eyebrow"><span class="p">$</span> cat subbrand-profiles/studio</p>
+      <h1 class="wordmark">Studio</h1>
+      <p class="tagline">Your workshop.</p>
+      <div class="badges">
+        <span class="badge"><span class="d"></span>Culterio Studio</span>
+        <span class="badge"><span class="d w"></span>Tauri Desktop</span>
+        <span class="badge"><span class="d"></span>FS25 Map Dev</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section>
+      <p class="slabel">Identity Summary</p>
+      <div class="idcard">
+        <div class="idhead"><span class="cdot r"></span><span class="cdot y"></span><span class="cdot g"></span><span class="idtitle">studio.json</span></div>
+        <div class="idrow"><span class="idkey">Type</span><span class="idval">Desktop toolkit <span style="color:var(--muted)">· FS25 map development</span></span></div>
+        <div class="idrow"><span class="idkey">Full name</span><span class="idval">Culterio Studio</span></div>
+        <div class="idrow"><span class="idkey">Platform</span><span class="idval">Tauri v2 desktop <span style="color:var(--muted)">(Rust + React)</span></span></div>
+        <div class="idrow"><span class="idkey">Signature</span><span class="idval"><span class="a">Forest #2D5016</span> + <span class="w">Gold #D4A017</span></span></div>
+        <div class="idrow"><span class="idkey">Why green</span><span class="idval">It builds farm maps.<span class="sm">agricultural domain → agricultural palette, on the dark canvas.</span></span></div>
+        <div class="idrow"><span class="idkey">Domain</span><span class="idval">Desktop app <span style="color:var(--muted)">(no public domain)</span></span></div>
+        <div class="idrow"><span class="idkey">Voice</span><span class="idval" style="font-style:italic;color:var(--ink-2)">Developer-focused, tool-oriented. Sharp.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Visual Identity — Color</p>
+      <div class="swgrid">
+        <div class="sw"><div class="swc" style="background:#2D5016"><span class="swhex" style="color:rgba(255,255,255,0.85)">#2D5016</span></div><div class="swi"><div class="swn">Forest — Signature</div><div class="swr">Primary green, actions.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#7FB985"><span class="swhex" style="color:rgba(0,0,0,0.55)">#7FB985</span></div><div class="swi"><div class="swn">Forest Light</div><div class="swr">Names &amp; text on dark canvas.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#E8B84B"><span class="swhex" style="color:rgba(0,0,0,0.55)">#E8B84B</span></div><div class="swi"><div class="swn">Gold — Warm</div><div class="swr">Highlights, map markers.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#0B1220;border-bottom:1px solid var(--border)"><span class="swhex" style="color:var(--muted)">#0B1220</span></div><div class="swi"><div class="swn">Void — Canvas</div><div class="swr">The dark editor ground.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#10B981"><span class="swhex" style="color:rgba(0,0,0,0.55)">#10B981</span></div><div class="swi"><div class="swn">Emerald — Success</div><div class="swr">Build passed, merged.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#F8FAFC"><span class="swhex" style="color:rgba(0,0,0,0.55)">#F8FAFC</span></div><div class="swi"><div class="swn">Ink — Text</div><div class="swr">Body copy, headings.</div></div></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Typography</p>
+      <div class="tblocks">
+        <div class="tblock">
+          <div class="tmeta">Display — Plus Jakarta Sans 800</div>
+          <div class="tdisplay">Studio</div>
+          <div class="tspecs"><span>Font: <b>Plus Jakarta Sans</b></span><span>Weight: <b>800 ExtraBold</b></span><span>Color: <b>Forest #7FB985</b></span></div>
+        </div>
+        <div class="tblock">
+          <div class="tmeta">Data &amp; Code — JetBrains Mono</div>
+          <div class="tmono">
+            <span class="kw">const</span> studio = {<br>
+            &nbsp;&nbsp;platform: <span class="st">"tauri-v2"</span>,<br>
+            &nbsp;&nbsp;domain: <span class="st">"fs25-maps"</span>,<br>
+            &nbsp;&nbsp;accent: <span class="st">"#2D5016"</span>, <span class="cm">// forest</span><br>
+            &nbsp;&nbsp;symbols: <span class="nu">457</span>,<br>
+            };
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Design Principles</p>
+      <div class="plist">
+        <div class="princ"><div class="pnum">01</div><div><div class="ptitle">Green, because maps</div><div class="pdesc">Studio builds agricultural maps. It shares Ferma's forest + gold — the land palette — but on the <span class="a">dark editor canvas</span> a developer lives in.</div></div></div>
+        <div class="princ"><div class="pnum">02</div><div><div class="ptitle">Tool, not toy</div><div class="pdesc">Sharp, developer-focused, dense. Parsers, symbols, terrain bakes. The interface is a workshop bench — everything within reach, nothing precious.</div></div></div>
+        <div class="princ"><div class="pnum">03</div><div><div class="ptitle">Dark by default</div><div class="pdesc">Unlike Ferma, Studio is dark — it's a desktop dev tool, used for hours in focus. Same Blueprint skeleton, agricultural accent, developer's canvas.</div></div></div>
+        <div class="princ"><div class="pnum">04</div><div><div class="ptitle">Same family</div><div class="pdesc">Plus Jakarta Sans, same spacing, same radius. Studio is unmistakably Culterio — a green tool in a blue-and-violet family, by design.</div></div></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Brand in Practice — Build</p>
+      <div class="term">
+        <div class="tbar"><div class="tdots"><span class="td r"></span><span class="td y"></span><span class="td g"></span></div><span class="ttitle">studio — build — 80x24</span></div>
+        <div class="tbody">
+          <div class="tpl"><span class="tp">$</span><span class="tc">studio build --map sample-valley</span><span class="cursor"></span></div>
+          <div class="to">› parsing <span class="w">KML</span> · 42 fields</div>
+          <div class="to">&nbsp;&nbsp;<span class="ok">●</span> terrain baked · <span class="ok">250 ha</span></div>
+          <div class="to">&nbsp;&nbsp;<span class="ok">●</span> <span class="nu">457</span> symbols · heightmap ok</div>
+          <div class="to">━ <span class="g">build passed</span> · exit <span class="ok">0</span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fbrand">Studio</div>
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026<br>Sub-brand Profile · Blueprint · under Culterio.</div>
+      <nav class="fnav"><a href="ferma.html">← Ferma</a><a href="john-adrian.html">John Adrian →</a></nav>
+    </div>
+  </footer>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>

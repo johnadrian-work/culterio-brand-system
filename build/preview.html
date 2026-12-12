@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Token CSS — consumption proof</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <!-- The whole point: the generated token CSS drives everything below. -->
+  <link rel="stylesheet" href="../dist/culterio.css" />
+  <link rel="stylesheet" href="../dist/brands.css" />
+  <style>
+    /* This stylesheet uses ONLY the generated token vars — no hardcoded brand values. */
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{background:#05070d;color:#F8FAFC;font-family:'Plus Jakarta Sans',sans-serif;padding:40px 28px 80px;}
+    h1{font-weight:800;font-size:34px;letter-spacing:-.03em;margin-bottom:6px;}
+    .sub{color:#94A3B8;font-family:'JetBrains Mono',monospace;font-size:12.5px;margin-bottom:32px;}
+    .sub b{color:#5B9DFF;}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto;}
+    @media(max-width:820px){.grid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:560px){.grid{grid-template-columns:1fr;}}
+
+    /* ONE component, styled purely from --brand-* / --ct-* — swap [data-brand] to re-skin. */
+    .card{
+      background:var(--brand-background);
+      color:var(--brand-foreground);
+      border:1px solid var(--brand-border);
+      border-radius:var(--ct-radius-lg);
+      padding:22px;
+      font-family:var(--brand-font-body);
+      display:flex;flex-direction:column;gap:14px;
+    }
+    .bar{height:6px;width:56px;border-radius:var(--ct-radius-full);background:var(--brand-accent);}
+    .name{font-family:var(--brand-font-display);font-weight:800;font-size:26px;letter-spacing:-.03em;color:var(--brand-accent);}
+    .body{font-size:13.5px;line-height:1.55;color:var(--brand-foreground);opacity:.82;}
+    .btn{align-self:flex-start;background:var(--brand-accent);color:#fff;border:none;border-radius:var(--ct-radius-md);
+      padding:9px 16px;font-weight:700;font-size:13px;font-family:var(--brand-font-body);cursor:pointer;}
+    .btn:hover{background:var(--brand-accent-hover,var(--brand-accent));}
+    .chip{align-self:flex-start;font-family:var(--brand-font-mono);font-size:11px;color:var(--brand-accent);
+      background:transparent;border:1px solid var(--brand-border);border-radius:var(--ct-radius-sm);padding:4px 8px;}
+    .status{display:flex;gap:8px;}
+    .dot{width:9px;height:9px;border-radius:var(--ct-radius-full);}
+    .ok{background:var(--brand-success);}.wr{background:var(--brand-warning);}.er{background:var(--brand-error);}
+    .tag{position:absolute;top:12px;right:14px;font-family:'JetBrains Mono',monospace;font-size:10px;color:#64748B;}
+    .card{position:relative;}
+  </style>
+</head>
+<body>
+  <h1>One component, six brands</h1>
+  <p class="sub">Every card below is the <b>same markup + same CSS</b> — only <b>[data-brand]</b> changes. All values come from the generated token CSS. This is the "swap one thing" thesis, proven.</p>
+
+  <div class="grid">
+    <div class="card" data-brand="culterio"><span class="tag">culterio</span><div class="bar"></div><div class="name">Culterio.</div><div class="body">Parent brand. Identity root. Builds tools and ships.</div><button class="btn">Primary action</button><span class="chip">$ ember accent</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+
+    <div class="card" data-brand="vatra"><span class="tag">vatra</span><div class="bar"></div><div class="name">Vatra</div><div class="body">Personal hub. The Blueprint reference implementation.</div><button class="btn">Primary action</button><span class="chip">$ cobalt accent</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+
+    <div class="card" data-brand="cuget-pro"><span class="tag">cuget-pro</span><div class="bar"></div><div class="name">Cuget Pro</div><div class="body">AI memory product. It remembers, so you don't have to.</div><button class="btn">Primary action</button><span class="chip">$ violet accent</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+
+    <div class="card" data-brand="ferma"><span class="tag">ferma</span><div class="bar"></div><div class="name">Ferma</div><div class="body">Farm Management System. The sole light-theme brand.</div><button class="btn">Primary action</button><span class="chip">$ forest + gold</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+
+    <div class="card" data-brand="studio"><span class="tag">studio</span><div class="bar"></div><div class="name">Studio</div><div class="body">FS25 map-dev toolkit. Dark canvas, agricultural green.</div><button class="btn">Primary action</button><span class="chip">$ forest accent</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+
+    <div class="card" data-brand="john-adrian"><span class="tag">john-adrian · light</span><div class="bar"></div><div class="name">John Adrian</div><div class="body">Personal portfolio. Light-first, cream ground.</div><button class="btn">Primary action</button><span class="chip">$ cobalt + ember</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+
+    <div class="card" data-brand="john-adrian" data-theme="dark"><span class="tag">john-adrian · dark</span><div class="bar"></div><div class="name">John Adrian</div><div class="body">Same brand, dark toggle — first-class. Proves the [data-theme="dark"] block.</div><button class="btn">Primary action</button><span class="chip">$ dark variant</span><div class="status"><span class="dot ok"></span><span class="dot wr"></span><span class="dot er"></span></div></div>
+  </div>
+</body>
+</html>

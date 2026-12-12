@@ -1,0 +1,27 @@
+/* Culterio. Brand System — generated from tokens/ · v3.12.0
+   DO NOT EDIT — run: node build/build-css.mjs
+   Brand: Vatra */
+
+:root {
+  --brand-background: #0B1220;
+  --brand-background-secondary: #0F172A;
+  --brand-background-sunken: #1E293B;
+  --brand-surface-frost: rgba(11,18,32,0.62);
+  --brand-foreground: #F8FAFC;
+  --brand-foreground-muted: #94A3B8;
+  --brand-accent: #004494;
+  --brand-accent-hover: #003A78;
+  --brand-accent-on-dark: #5B9DFF;
+  --brand-accent-warm: #F97316;
+  --brand-success: #10B981;
+  --brand-error: #EF4444;
+  --brand-warning: #F59E0B;
+  --brand-border: #1E293B;
+  --brand-border-subtle: #162135;
+  --brand-ring: #5B9DFF;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}

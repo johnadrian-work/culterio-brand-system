@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logo Assets | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="The Culterio. wordmark logo — outlined SVG variants (dark, light, mono, white) and sub-brand wordmarks. Font-independent vector paths." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{--bg:#0B1220;--card:#0F172A;--border:#1E293B;--ink:#F8FAFC;--muted:#94A3B8;--subtle:#64748B;--acc:#5B9DFF;--ember:#F97316;
+      --font:'Plus Jakarta Sans',system-ui,sans-serif;--mono:'JetBrains Mono',monospace;--max:1000px;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;padding:0 0 80px;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    .hero{padding:64px 0 32px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:16px;}
+    h1{font-weight:800;font-size:clamp(36px,7vw,64px);letter-spacing:-.04em;line-height:.98;}
+    .lead{color:#E2E8F0;font-weight:500;max-width:56ch;margin-top:16px;}
+    .lead b{color:var(--ink);}
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--subtle);margin:44px 0 18px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}.slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+    @media(max-width:640px){.grid{grid-template-columns:1fr;}}
+    .cell{border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+    .stage{height:150px;display:flex;align-items:center;justify-content:center;padding:34px;}
+    .stage img{max-width:78%;max-height:78px;}
+    .stage.dark{background:#0B1220;}.stage.light{background:#F9F9F6;}.stage.white{background:#FFFFFF;}
+    .stage.photo{background:linear-gradient(135deg,#1e293b,#0b1220 60%,#312e1a);}
+    .cap{padding:11px 16px;font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--border);}
+    .cap .f{color:var(--subtle);}
+    .subgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    @media(max-width:760px){.subgrid{grid-template-columns:1fr 1fr;}}
+    @media(max-width:480px){.subgrid{grid-template-columns:1fr;}}
+    .scell{border:1px solid var(--border);border-radius:12px;background:#0B1220;overflow:hidden;}
+    .scell .st{height:96px;display:flex;align-items:center;justify-content:center;padding:22px;}
+    .scell img{max-width:82%;max-height:44px;}
+    .note{font-size:14px;color:#CBD5E1;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin-top:14px;}
+    .note b{color:var(--ink);}.note code{font-family:var(--mono);font-size:12.5px;color:var(--acc);}
+    .foot{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:40px;padding-top:20px;border-top:1px solid var(--border);}
+    .foot .v{color:var(--acc);}
+  </style>
+</head>
+<body>
+  <section class="hero"><div class="wrap">
+    <p class="eyebrow">Brand System · Logo Assets</p>
+    <h1>The Wordmark</h1>
+    <p class="lead">The logo <b>is</b> the wordmark — Plus Jakarta Sans ExtraBold, tracking −0.045em, ember period. These SVGs are <b>outlined vector paths</b> (font-independent): they render identically anywhere, no webfont required.</p>
+  </div></section>
+
+  <div class="wrap">
+    <p class="slabel">Parent — Culterio.</p>
+    <div class="grid">
+      <div class="cell"><div class="stage dark"><img src="culterio-wordmark-dark.svg" alt="Culterio. on dark"></div><div class="cap"><span>on dark</span><span class="f">culterio-wordmark-dark.svg</span></div></div>
+      <div class="cell"><div class="stage light"><img src="culterio-wordmark-light.svg" alt="Culterio. on light"></div><div class="cap"><span>on light</span><span class="f">culterio-wordmark-light.svg</span></div></div>
+      <div class="cell"><div class="stage white"><img src="culterio-wordmark-mono.svg" alt="Culterio. monochrome"></div><div class="cap"><span>monochrome · print</span><span class="f">culterio-wordmark-mono.svg</span></div></div>
+      <div class="cell"><div class="stage photo"><img src="culterio-wordmark-white.svg" alt="Culterio. white reversed"></div><div class="cap"><span>white · reversed</span><span class="f">culterio-wordmark-white.svg</span></div></div>
+    </div>
+
+    <p class="slabel">Sub-brands — same treatment, own accent, no period</p>
+    <div class="subgrid">
+      <div class="scell"><div class="st"><img src="subbrand-vatra.svg" alt="Vatra"></div><div class="cap"><span>Vatra</span><span class="f">cobalt</span></div></div>
+      <div class="scell"><div class="st"><img src="subbrand-cuget-pro.svg" alt="Cuget Pro"></div><div class="cap"><span>Cuget Pro</span><span class="f">violet</span></div></div>
+      <div class="scell"><div class="st"><img src="subbrand-ferma.svg" alt="Ferma"></div><div class="cap"><span>Ferma</span><span class="f">forest</span></div></div>
+      <div class="scell"><div class="st"><img src="subbrand-studio.svg" alt="Studio"></div><div class="cap"><span>Studio</span><span class="f">forest</span></div></div>
+      <div class="scell"><div class="st"><img src="subbrand-john-adrian.svg" alt="John Adrian"></div><div class="cap"><span>John Adrian</span><span class="f">cobalt</span></div></div>
+      <div class="scell"><div class="st"><img src="subbrand-git.svg" alt="Git"></div><div class="cap"><span>Git</span><span class="f">specimen</span></div></div>
+    </div>
+
+    <p class="slabel">Ferma — emblem lockup (ratified 2026-07-16)</p>
+    <div class="grid">
+      <div class="cell"><div class="stage light"><img src="ferma-lockup.svg" alt="Ferma lockup, forest on light"></div><div class="cap"><span>primary, on light</span><span class="f">ferma-lockup.svg</span></div></div>
+      <div class="cell"><div class="stage" style="background:#173B1E;"><img src="ferma-lockup-white.svg" alt="Ferma lockup, white on dark"></div><div class="cap"><span>reversed, on dark</span><span class="f">ferma-lockup-white.svg</span></div></div>
+      <div class="cell"><div class="stage light"><img src="ferma-lockup-mono.svg" alt="Ferma lockup, monochrome"></div><div class="cap"><span>mono / print</span><span class="f">ferma-lockup-mono.svg</span></div></div>
+      <div class="cell"><div class="stage light"><img src="ferma-emblem.svg" alt="Ferma emblem" style="max-height:72px;"></div><div class="cap"><span>icon-only</span><span class="f">ferma-emblem.svg</span></div></div>
+      <div class="cell"><div class="stage light"><img src="ferma-favicon.svg" alt="Ferma app icon" style="max-height:72px;"></div><div class="cap"><span>square app tile</span><span class="f">ferma-favicon.svg</span></div></div>
+    </div>
+    <div class="note"><b>The one sub-brand with an emblem</b> — the C-brazde mark shipped with the product (example.invalid) and was ratified into the system. Lockup text is set in <b>Manrope 800</b> (Ferma&#39;s sanctioned font), tracking &minus;0.03em. <code>subbrand-ferma.svg</code> above stays for cross-brand family sheets.</div>
+
+    <div class="note"><b>Only the parent carries the period</b>, and it is always ember (<code>#F97316</code>). Sub-brands never do. Clear space = 1× cap height. Min digital size 16px. Never stretch, rotate, recolor the period, or substitute the font. Square marks: parent <code>C.</code> monogram at <code>/favicon.svg</code> (v3.4); Ferma <code>ferma-favicon.svg</code> (v3.6).</div>
+
+    <div class="foot"><span class="v">Brand System v3.1.0</span> — Logo assets · outlined from Plus Jakarta Sans ExtraBold · July 2026</div>
+  </div>
+</body>
+</html>

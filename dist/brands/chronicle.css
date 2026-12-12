@@ -1,0 +1,59 @@
+/* Culterio. Brand System — generated from tokens/ · v3.12.0
+   DO NOT EDIT — run: node build/build-css.mjs
+   Brand: Chronicle */
+
+:root {
+  --brand-color-paper-50: #F7F5EF;
+  --brand-color-paper-100: #F1EEE6;
+  --brand-color-paper-200: #E6E2D6;
+  --brand-color-paper-300: #DCD8CB;
+  --brand-color-paper-400: #CFCABB;
+  --brand-color-ink-400: #8A877F;
+  --brand-color-ink-500: #6B6B6B;
+  --brand-color-ink-700: #333333;
+  --brand-color-ink-900: #111111;
+  --brand-color-signal-100: #FDE3C2;
+  --brand-color-signal-300: #F9B45E;
+  --brand-color-signal-500: #F5931E;
+  --brand-color-signal-600: #E07F0A;
+  --brand-color-signal-700: #B86400;
+  --brand-color-data-100: #D6E5FB;
+  --brand-color-data-200: #A9C7F7;
+  --brand-color-data-400: #5B8EEB;
+  --brand-color-data-500: #1D5BD8;
+  --brand-color-data-700: #0F3C9E;
+  --brand-color-alert-500: #E5332A;
+  --brand-color-alert-700: #B3241D;
+  --brand-color-violet-500: #7B2FE0;
+  --brand-color-green-500: #1DB954;
+  --brand-color-plum-500: #4A1030;
+  --brand-background: #F1EEE6;
+  --brand-background-secondary: #F7F5EF;
+  --brand-background-sunken: #E6E2D6;
+  --brand-foreground: #111111;
+  --brand-foreground-secondary: #333333;
+  --brand-foreground-muted: #6B6B6B;
+  --brand-foreground-inverse: #F7F5EF;
+  --brand-primary: #1D5BD8;
+  --brand-accent: #F5931E;
+  --brand-accent-hover: #E07F0A;
+  --brand-accent-soft: #FDE3C2;
+  --brand-on-accent: #111111;
+  --brand-highlight: #F5931E;
+  --brand-success: #1DB954;
+  --brand-error: #E5332A;
+  --brand-warning: #F5931E;
+  --brand-info: #1D5BD8;
+  --brand-border: #DCD8CB;
+  --brand-border-subtle: #E6E2D6;
+  --brand-divider: #D6D2C6;
+  --brand-ring: #1D5BD8;
+  --brand-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --brand-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand-font: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --brand-radius-none: 0px;
+  --brand-radius-sm: 2px;
+  --brand-radius-badge: 6px;
+}

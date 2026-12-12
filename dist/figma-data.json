@@ -1,0 +1,472 @@
+{
+  "prims": [
+    [
+      "cobalt/50",
+      "#EBF2FF"
+    ],
+    [
+      "cobalt/100",
+      "#D6E5FF"
+    ],
+    [
+      "cobalt/150",
+      "#E8EFF6"
+    ],
+    [
+      "cobalt/200",
+      "#ADC9FF"
+    ],
+    [
+      "cobalt/300",
+      "#7FA8F0"
+    ],
+    [
+      "cobalt/400",
+      "#5B9DFF"
+    ],
+    [
+      "cobalt/500",
+      "#004494"
+    ],
+    [
+      "cobalt/600",
+      "#003A78"
+    ],
+    [
+      "cobalt/700",
+      "#002D5E"
+    ],
+    [
+      "cobalt/800",
+      "#00224A"
+    ],
+    [
+      "cobalt/900",
+      "#001837"
+    ],
+    [
+      "cobalt/950",
+      "#000D24"
+    ],
+    [
+      "cyan/300",
+      "#67E8F9"
+    ],
+    [
+      "cyan/400",
+      "#22D3EE"
+    ],
+    [
+      "cyan/500",
+      "#06B6D4"
+    ],
+    [
+      "cyan/600",
+      "#0891B2"
+    ],
+    [
+      "ember/50",
+      "#FFF7ED"
+    ],
+    [
+      "ember/100",
+      "#FFEDD5"
+    ],
+    [
+      "ember/200",
+      "#FED7AA"
+    ],
+    [
+      "ember/300",
+      "#FDBA74"
+    ],
+    [
+      "ember/400",
+      "#FB923C"
+    ],
+    [
+      "ember/500",
+      "#F97316"
+    ],
+    [
+      "ember/600",
+      "#EA580C"
+    ],
+    [
+      "ember/700",
+      "#C2410C"
+    ],
+    [
+      "ember/800",
+      "#9A3412"
+    ],
+    [
+      "ember/900",
+      "#7C2D12"
+    ],
+    [
+      "ember/950",
+      "#431407"
+    ],
+    [
+      "slate/50",
+      "#F8FAFC"
+    ],
+    [
+      "slate/100",
+      "#F1F5F9"
+    ],
+    [
+      "slate/200",
+      "#E2E8F0"
+    ],
+    [
+      "slate/300",
+      "#CBD5E1"
+    ],
+    [
+      "slate/400",
+      "#94A3B8"
+    ],
+    [
+      "slate/500",
+      "#64748B"
+    ],
+    [
+      "slate/600",
+      "#475569"
+    ],
+    [
+      "slate/700",
+      "#334155"
+    ],
+    [
+      "slate/800",
+      "#1E293B"
+    ],
+    [
+      "slate/900",
+      "#0F172A"
+    ],
+    [
+      "slate/950",
+      "#020617"
+    ],
+    [
+      "blueprint/paper",
+      "#FAF8F1"
+    ],
+    [
+      "blueprint/grid",
+      "#EDE6CF"
+    ],
+    [
+      "blueprint/edge",
+      "#E5DDC8"
+    ],
+    [
+      "blueprint/ink",
+      "#A37C2E"
+    ],
+    [
+      "forest/50",
+      "#F0F8F1"
+    ],
+    [
+      "forest/100",
+      "#E2F0E3"
+    ],
+    [
+      "forest/200",
+      "#B8D9BA"
+    ],
+    [
+      "forest/300",
+      "#8AB88E"
+    ],
+    [
+      "forest/400",
+      "#5A8C5F"
+    ],
+    [
+      "forest/500",
+      "#3D6B42"
+    ],
+    [
+      "forest/600",
+      "#2E5233"
+    ],
+    [
+      "forest/700",
+      "#173B1E"
+    ],
+    [
+      "forest/brand",
+      "#2D5016"
+    ],
+    [
+      "gold/400",
+      "#E8B84B"
+    ],
+    [
+      "gold/500",
+      "#D4A017"
+    ],
+    [
+      "gold/600",
+      "#A87D12"
+    ],
+    [
+      "emerald/400",
+      "#34D399"
+    ],
+    [
+      "emerald/500",
+      "#10B981"
+    ],
+    [
+      "emerald/600",
+      "#059669"
+    ],
+    [
+      "amber/400",
+      "#FBBF24"
+    ],
+    [
+      "amber/500",
+      "#F59E0B"
+    ],
+    [
+      "amber/600",
+      "#B45309"
+    ],
+    [
+      "red/400",
+      "#F87171"
+    ],
+    [
+      "red/500",
+      "#EF4444"
+    ],
+    [
+      "red/600",
+      "#DC2626"
+    ],
+    [
+      "red/700",
+      "#BA1A1A"
+    ],
+    [
+      "violet/400",
+      "#A78BFA"
+    ],
+    [
+      "violet/500",
+      "#8B5CF6"
+    ]
+  ],
+  "scale": {
+    "spacing": [
+      [
+        "0",
+        0
+      ],
+      [
+        "1",
+        4
+      ],
+      [
+        "2",
+        8
+      ],
+      [
+        "3",
+        12
+      ],
+      [
+        "4",
+        16
+      ],
+      [
+        "5",
+        20
+      ],
+      [
+        "6",
+        24
+      ],
+      [
+        "8",
+        32
+      ],
+      [
+        "10",
+        40
+      ],
+      [
+        "12",
+        48
+      ],
+      [
+        "16",
+        64
+      ],
+      [
+        "20",
+        80
+      ],
+      [
+        "24",
+        96
+      ],
+      [
+        "32",
+        128
+      ]
+    ],
+    "radius": [
+      [
+        "none",
+        0
+      ],
+      [
+        "xs",
+        4
+      ],
+      [
+        "sm",
+        6
+      ],
+      [
+        "md",
+        8
+      ],
+      [
+        "lg",
+        10
+      ],
+      [
+        "xl",
+        12
+      ],
+      [
+        "2xl",
+        16
+      ],
+      [
+        "3xl",
+        24
+      ],
+      [
+        "full",
+        9999
+      ]
+    ]
+  },
+  "brands": {
+    "chronicle": {
+      "name": "Chronicle",
+      "sem": {}
+    },
+    "cuget-pro": {
+      "name": "Cuget Pro",
+      "sem": {
+        "background": "#0B1220",
+        "backgroundSecondary": "#0F172A",
+        "foreground": "#F8FAFC",
+        "foregroundMuted": "#94A3B8",
+        "accent": "#8B5CF6",
+        "accentHover": "#7C3AED",
+        "border": "#1E293B",
+        "ring": "#8B5CF6",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    },
+    "culterio": {
+      "name": "Culterio.",
+      "sem": {
+        "background": "#0B1220",
+        "backgroundSecondary": "#0F172A",
+        "foreground": "#F8FAFC",
+        "foregroundMuted": "#94A3B8",
+        "accent": "#F97316",
+        "accentHover": "#EA580C",
+        "border": "#1E293B",
+        "ring": "#F97316",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    },
+    "ferma": {
+      "name": "Ferma",
+      "sem": {
+        "background": "#F9F9F6",
+        "backgroundSecondary": "#F4F4F1",
+        "foreground": "#1A1C1B",
+        "foregroundMuted": "#5F665D",
+        "accent": "#2D5016",
+        "accentHover": "#2E5233",
+        "border": "#E5E5E2",
+        "ring": "#3D6B42",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#BA1A1A"
+      }
+    },
+    "john-adrian": {
+      "name": "John Adrian",
+      "sem": {
+        "background": "#FAF6EF",
+        "backgroundSecondary": "#F6EFE2",
+        "foreground": "#0F172A",
+        "foregroundMuted": "#64748B",
+        "accent": "#004494",
+        "accentHover": "#003A78",
+        "border": "rgba(15,23,42,0.10)",
+        "ring": "#004494",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    },
+    "studio": {
+      "name": "Studio",
+      "sem": {
+        "background": "#0B1220",
+        "backgroundSecondary": "#0F172A",
+        "foreground": "#F8FAFC",
+        "foregroundMuted": "#94A3B8",
+        "accent": "#2D5016",
+        "accentHover": "#173B1E",
+        "border": "#1E293B",
+        "ring": "#5A8C5F",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    },
+    "vatra-v7": {
+      "name": "Vatra V7",
+      "sem": {}
+    },
+    "vatra": {
+      "name": "Vatra",
+      "sem": {
+        "background": "#0B1220",
+        "backgroundSecondary": "#0F172A",
+        "foreground": "#F8FAFC",
+        "foregroundMuted": "#94A3B8",
+        "accent": "#004494",
+        "accentHover": "#003A78",
+        "border": "#1E293B",
+        "ring": "#5B9DFF",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    }
+  }
+}

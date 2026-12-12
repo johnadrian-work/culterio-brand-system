@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Print — Card &amp; Letterhead | Culterio.</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio print templates — business card (85×55mm) and A4 letterhead, print-ready." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--muted:#94A3B8;--subtle:#64748B;
+      --ember:#F97316;--cobalt:#004494;--cobalt-lt:#5B9DFF;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;--max:1000px;
+    }
+    html{-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--cobalt-lt);}.crumb-in .sep{color:var(--subtle);}.crumb-in .cur{color:var(--cobalt-lt);}
+    .printbtn{font-family:var(--font);font-weight:700;font-size:12.5px;color:#0B1220;background:var(--cobalt-lt);border:none;border-radius:9999px;padding:8px 16px;cursor:pointer;}
+
+    .hero{padding:56px 0 28px;}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt-lt);margin-bottom:16px;}
+    h1{font-weight:800;font-size:clamp(34px,6vw,58px);letter-spacing:-.04em;line-height:.96;margin-bottom:14px;}
+    .lead{color:#E2E8F0;max-width:52ch;font-size:16px;font-weight:500;}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--subtle);margin:40px 0 20px;}
+    .studio{background:#141C2B;border:1px solid var(--border);border-radius:16px;padding:44px 28px;display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;}
+    .pcap{font-family:var(--mono);font-size:10.5px;color:var(--muted);text-align:center;margin-top:12px;letter-spacing:.04em;}
+
+    /* ── business card 85×55mm (screen preview scaled) ── */
+    .card-set{display:flex;flex-direction:column;gap:16px;}
+    .bcard{width:340px;height:220px;border-radius:14px;box-shadow:0 20px 45px -18px rgba(0,0,0,.6);overflow:hidden;font-family:var(--font);}
+    .bcard.front{background:#FAF6EF;color:#0F172A;padding:26px;display:flex;flex-direction:column;justify-content:space-between;}
+    .bcard.front .nm{font-weight:800;font-size:30px;letter-spacing:-.03em;}
+    .bcard.front .nm .d{color:var(--ember);}
+    .bcard.front .rl{font-size:13px;color:#475569;margin-top:3px;}
+    .bcard.front .ft{display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--mono);font-size:12px;color:#334155;}
+    .bcard.front .mk{width:26px;height:6px;border-radius:9999px;background:var(--cobalt);position:relative;}
+    .bcard.front .mk::after{content:'';position:absolute;right:-11px;top:0;width:6px;height:6px;border-radius:50%;background:var(--ember);}
+    .bcard.back{background:#0B1220;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;}
+    .bcard.back .bnm{font-weight:800;font-size:26px;letter-spacing:-.03em;color:var(--cobalt-lt);}
+    .bcard.back .tag{font-size:12.5px;color:var(--muted);}
+
+    /* ── A4 letterhead (screen preview) ── */
+    .letter{width:300px;background:#fff;border-radius:8px;box-shadow:0 20px 45px -18px rgba(0,0,0,.6);overflow:hidden;aspect-ratio:1/1.414;padding:26px;display:flex;flex-direction:column;color:#0F172A;}
+    .letter .lh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #0F172A;padding-bottom:14px;}
+    .letter .lh .lg{font-weight:800;font-size:22px;letter-spacing:-.03em;}.letter .lh .lg .d{color:var(--ember);}
+    .letter .lh .co{font-family:var(--mono);font-size:9px;color:#64748B;text-align:right;line-height:1.6;}
+    .letter .lines{margin-top:24px;display:flex;flex-direction:column;gap:9px;flex:1;}
+    .letter .lines i{height:6px;border-radius:3px;background:#EEF2F6;}
+    .letter .lines i:first-child{width:55%;background:#E2E8F0;}
+    .letter .lines i:last-child{width:38%;}
+    .letter .lf{font-family:var(--mono);font-size:8.5px;color:#94A3B8;border-top:1px solid #E2E8F0;padding-top:10px;}
+
+    footer{border-top:1px solid var(--border);margin-top:44px;}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}.fmeta .v{color:var(--cobalt-lt);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}.fnav a{color:var(--muted);}.fnav a:hover{color:var(--cobalt-lt);}
+
+    /* ══════════════ PRINT ══════════════ */
+    @page{margin:0;}
+    @media print{
+      .crumb,.hero,.slabel,.pcap,footer,#toTop{display:none!important;}
+      body{background:#fff;}
+      .studio{background:#fff;border:none;padding:0;display:block;}
+      .card-set{display:block;}
+      /* business card at real size 85×55mm, one per page */
+      .bcard{width:85mm;height:55mm;border-radius:0;box-shadow:none;page-break-after:always;margin:0;}
+      .bcard.front{padding:8mm;} .bcard.front .nm{font-size:20pt;} .bcard.front .rl{font-size:9pt;} .bcard.front .ft{font-size:8pt;}
+      .bcard.back .bnm{font-size:18pt;}
+      /* letterhead full A4 */
+      .letter{width:210mm;height:297mm;border-radius:0;box-shadow:none;aspect-ratio:auto;padding:20mm;page-break-before:always;}
+      .letter .lh .lg{font-size:22pt;} .letter .lh .co{font-size:8pt;}
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in">
+      <span><span style="color:var(--cobalt-lt)">$</span> <a href="../index.html">brand-system</a><span class="sep"> / </span>templates<span class="sep"> / </span><span class="cur">print</span></span>
+      <button class="printbtn" onclick="window.print()">Print / PDF ↧</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Templates · Print</p>
+      <h1>Print, on brand.</h1>
+      <p class="lead">Business card (85×55mm) and A4 letterhead — print-ready. Hit <b>Print / PDF</b> and they export at real size; the on-screen UI drops away.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <p class="slabel">// Business card — John Adrian</p>
+    <div class="studio">
+      <div>
+        <div class="card-set">
+          <div class="bcard front">
+            <div><div class="nm">John Adrian<span class="d">.</span></div><div class="rl">Product Designer &amp; Agri-Tech Founder</div></div>
+            <div class="ft"><span>johnadrian.work</span><span class="mk"></span></div>
+          </div>
+          <div class="bcard back"><div class="bnm">John Adrian</div><div class="tag">Building tools for the land and the mind.</div></div>
+        </div>
+        <div class="pcap">front (cream) + back (dark) · cobalt + ember · 85×55mm</div>
+      </div>
+    </div>
+
+    <p class="slabel">// Letterhead — Culterio. A4</p>
+    <div class="studio">
+      <div>
+        <div class="letter">
+          <div class="lh"><div class="lg">Culterio<span class="d">.</span></div><div class="co">culterio.com<br>[contact details]<br>România</div></div>
+          <div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="lf">Culterio. · Building tools for the land and the mind. · culterio.com</div>
+        </div>
+        <div class="pcap">A4 · ember period header · mono footer</div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Templates · Print</div>
+      <nav class="fnav"><a href="components.html">← Components</a><a href="index.html">Templates →</a></nav>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;width:60px;height:60px;border-radius:9999px;cursor:pointer;background:var(--card);color:var(--cobalt-lt);border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .25s,transform .25s,background .2s,color .2s;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--cobalt-lt);color:#fff;transform:translateY(-3px);}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}window.addEventListener('scroll',s,{passive:true});s();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+
+</body>
+</html>

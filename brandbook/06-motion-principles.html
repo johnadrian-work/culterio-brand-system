@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>06 — Motion Principles | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio motion — durations, easing curves, functional-animation principles, and reduced-motion respect." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#5B9DFF;--ember:#F97316;--success:#10B981;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:1000px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:52px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}.crumb-in .sep{color:var(--faint);}.crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{padding:72px 0 40px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    .h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:52ch;}
+    .lead b{color:var(--ink);}
+
+    /* durations */
+    .durs{display:flex;flex-direction:column;gap:10px;}
+    .dur{display:grid;grid-template-columns:110px 70px 1fr;gap:16px;align-items:center;}
+    .dur .n{font-family:var(--mono);font-size:12px;color:var(--ink);font-weight:600;}
+    .dur .ms{font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .dur .track{height:8px;background:var(--sunken);border-radius:6px;overflow:hidden;position:relative;}
+    .dur .fill{position:absolute;top:0;left:0;height:100%;background:var(--acc);border-radius:6px;animation:sweep 2.4s var(--e,cubic-bezier(.4,0,.2,1)) infinite;}
+    @keyframes sweep{0%,12%{width:0;}60%,100%{width:100%;}}
+
+    /* easings */
+    .es{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+    @media(max-width:600px){.es{grid-template-columns:1fr;}}
+    .ecard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;}
+    .ecard .en{font-weight:800;font-size:15px;color:var(--acc);letter-spacing:-0.01em;}
+    .ecard .ev{font-family:var(--mono);font-size:11px;color:var(--muted);margin:4px 0 12px;}
+    .ecard .demo{height:8px;background:var(--sunken);border-radius:6px;overflow:hidden;}
+    .ecard .dot{width:20px;height:8px;background:var(--ember);border-radius:6px;animation:run 2s var(--e) infinite;}
+    @keyframes run{0%,10%{transform:translateX(0);}55%,100%{transform:translateX(calc(100% * 12));}}
+
+    .princ{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+    .prow{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:16px 22px;border-bottom:1px solid var(--border);}
+    .prow:last-child{border-bottom:none;}
+    @media(max-width:600px){.prow{grid-template-columns:1fr;gap:4px;}}
+    .prow .pk{font-weight:800;font-size:14px;color:var(--acc);letter-spacing:-0.01em;}
+    .prow .pv{font-size:13.5px;color:var(--ink-2);line-height:1.55;}
+    .prow .pv .em{color:var(--ember);font-weight:600;}
+    .curs{display:inline-block;width:8px;height:15px;background:var(--success);margin-left:4px;vertical-align:middle;animation:blink 1.1s step-end infinite;}
+    @keyframes blink{0%,100%{opacity:.9;}50%{opacity:0;}}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}.fnav a:hover{color:var(--acc);}
+
+    @media(prefers-reduced-motion:reduce){.fill,.dot,.curs{animation:none!important;}.fill{width:100%;}}
+    @media(max-width:700px){section{padding:40px 0;}}
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in"><span style="color:var(--acc)">$</span><a href="../index.html">brand-system</a><span class="sep">/</span>brandbook<span class="sep">/</span><span class="cur">06-motion-principles</span></div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Brandbook · 06</p>
+      <h1 class="h1">Motion</h1>
+      <p class="lead">Motion is <b>functional</b>. It confirms an action, guides the eye, or reveals state. Nothing animates just to look alive.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section>
+      <p class="slabel">Durations</p>
+      <div class="durs">
+        <div class="dur"><span class="n">instant</span><span class="ms">50ms</span><div class="track"><div class="fill" style="animation-duration:1.6s"></div></div></div>
+        <div class="dur"><span class="n">fast</span><span class="ms">100ms</span><div class="track"><div class="fill" style="animation-duration:1.8s"></div></div></div>
+        <div class="dur"><span class="n">normal</span><span class="ms">150ms</span><div class="track"><div class="fill" style="animation-duration:2s"></div></div></div>
+        <div class="dur"><span class="n">slow</span><span class="ms">250ms</span><div class="track"><div class="fill" style="animation-duration:2.3s"></div></div></div>
+        <div class="dur"><span class="n">slower</span><span class="ms">400ms</span><div class="track"><div class="fill" style="animation-duration:2.6s"></div></div></div>
+        <div class="dur"><span class="n">splash</span><span class="ms">1500ms</span><div class="track"><div class="fill" style="animation-duration:3s"></div></div></div>
+      </div>
+      <p style="font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:16px;">Hovers &amp; toggles: <b style="color:var(--ink-2)">fast–normal</b>. Page transitions: <b style="color:var(--ink-2)">slow–slower</b>. Splash only on load.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Easing</p>
+      <div class="es">
+        <div class="ecard"><div class="en">Default</div><div class="ev">cubic-bezier(0.4, 0, 0.2, 1)</div><div class="demo"><div class="dot" style="--e:cubic-bezier(.4,0,.2,1)"></div></div></div>
+        <div class="ecard"><div class="en">Spring</div><div class="ev">cubic-bezier(0.16, 1, 0.3, 1)</div><div class="demo"><div class="dot" style="--e:cubic-bezier(.16,1,.3,1)"></div></div></div>
+        <div class="ecard"><div class="en">Magnetic</div><div class="ev">cubic-bezier(0.25, 0.46, 0.45, 0.94)</div><div class="demo"><div class="dot" style="--e:cubic-bezier(.25,.46,.45,.94)"></div></div></div>
+        <div class="ecard"><div class="en">Bounce</div><div class="ev">cubic-bezier(0.68, -0.55, 0.27, 1.55)</div><div class="demo"><div class="dot" style="--e:cubic-bezier(.68,-0.55,.27,1.55)"></div></div></div>
+      </div>
+      <p style="font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:16px;">Default for most UI. <b style="color:var(--ink-2)">Spring</b> for entrances &amp; lifts. Bounce sparingly, playful moments only.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Principles</p>
+      <div class="princ">
+        <div class="prow"><div class="pk">Confirm, don't decorate</div><div class="pv">Every animation answers a question: did it work, where did it go, what changed. If it answers nothing, remove it.</div></div>
+        <div class="prow"><div class="pk">The cursor listens<span class="curs"></span></div><div class="pv">A blinking cursor says the system is <span class="em">listening</span>. A status-dot glow says a service is alive. Motion communicates state.</div></div>
+        <div class="prow"><div class="pk">Lift on hover</div><div class="pv">Cards lift 2–4px with the spring curve. Subtle, physical, responsive — never a jump.</div></div>
+        <div class="prow"><div class="pk">Never animate the logo</div><div class="pv">The wordmark holds still. The only motion the mark allows is the period, and only where it already lives.</div></div>
+        <div class="prow"><div class="pk">Respect reduced motion</div><div class="pv">Honour <code style="font-family:var(--mono);color:var(--ember)">prefers-reduced-motion</code>. Animations become instant; nothing essential depends on movement.</div></div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Brandbook 06 / 07</div>
+      <nav class="fnav"><a href="05-voice-tone.html">← 05 Voice</a><a href="07-do-dont.html">07 Do's &amp; Don'ts →</a></nav>
+    </div>
+  </footer>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>

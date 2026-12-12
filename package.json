@@ -1,0 +1,12 @@
+{
+  "name": "@culterio/brand-system",
+  "version": "3.12.0",
+  "private": true,
+  "description": "Culterio. brand system \u2014 design tokens, logo assets, and generated consumable CSS.",
+  "type": "module",
+  "scripts": {
+    "build:css": "node build/contrast.mjs && node build/build-css.mjs",
+    "contrast": "node build/contrast.mjs"
+  },
+  "license": "MIT"
+}

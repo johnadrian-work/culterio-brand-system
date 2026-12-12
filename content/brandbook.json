@@ -1,0 +1,871 @@
+[
+  {
+    "n": 1,
+    "slug": "01-brand-architecture",
+    "title": "Brand Architecture",
+    "lead": "One design language from a consuming app. A parent and six sub-brands, each wearing the same skeleton and changing exactly one thing — its signature accent.",
+    "sections": [
+      {
+        "heading": "The One Idea",
+        "kind": "text",
+        "note": null,
+        "items": [
+          "Every Culterio surface shares the same font, dark canvas, spacing and structure. The only thing a brand changes is its one accent. If two surfaces don't feel like siblings, one is wrong."
+        ]
+      },
+      {
+        "heading": "Hierarchy",
+        "kind": "cards",
+        "note": "Use the public product name consistently.",
+        "items": [
+          {
+            "title": "Culterio.",
+            "body": "parent · umbrella",
+            "meta": null
+          },
+          {
+            "title": "Vatra",
+            "body": "Personal hub · reference",
+            "meta": "example.invalid"
+          },
+          {
+            "title": "Cuget Pro",
+            "body": "AI memory product",
+            "meta": "example.invalid"
+          },
+          {
+            "title": "Ferma",
+            "body": "Farm Management",
+            "meta": "example.invalid"
+          },
+          {
+            "title": "Studio",
+            "body": "FS25 map toolkit",
+            "meta": "desktop app"
+          },
+          {
+            "title": "John Adrian",
+            "body": "Personal brand",
+            "meta": "johnadrian.work"
+          },
+          {
+            "title": "Git",
+            "body": "Use the public product name consistently.",
+            "meta": "example.invalid"
+          }
+        ]
+      },
+      {
+        "heading": "DNA — one row per brand",
+        "kind": "table",
+        "note": "Shared by all: Plus Jakarta Sans · JetBrains Mono (data) · #0B1220 canvas (Ferma = light) · same spacing & radius. Sanctioned exceptions: John Adrian display = Geist · Ferma = Manrope + Inter, radius 4/6/8/12.",
+        "items": [
+          {
+            "columns": [
+              "Brand",
+              "Accent",
+              "Theme",
+              "Role",
+              "Domain"
+            ],
+            "rows": [
+              [
+                "Culterio.",
+                "Ember",
+                "Dark",
+                "Parent / umbrella",
+                "culterio.com"
+              ],
+              [
+                "Vatra",
+                "Cobalt + Ember",
+                "Dark",
+                "Hub · reference",
+                "example.invalid"
+              ],
+              [
+                "Cuget Pro",
+                "Violet",
+                "Dark",
+                "AI memory product",
+                "example.invalid"
+              ],
+              [
+                "Ferma",
+                "Forest + Gold",
+                "Light",
+                "Farm Management",
+                "example.invalid"
+              ],
+              [
+                "Studio",
+                "Forest + Gold",
+                "Dark",
+                "FS25 map toolkit",
+                "desktop app"
+              ],
+              [
+                "John Adrian",
+                "Cobalt + Ember",
+                "Light + Dark",
+                "Personal brand",
+                "johnadrian.work"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rules that hold the system",
+        "kind": "cards",
+        "note": null,
+        "items": [
+          {
+            "title": "The period",
+            "body": "Only the parent carries it: Culterio. Sub-brands never do — it's Ferma, not Ferma with a period.",
+            "meta": null
+          },
+          {
+            "title": "One accent per surface",
+            "body": "Never two brands' colors on one page. Agriculturals (Ferma, Studio) keep green; the rest stay in blue/violet/ember.",
+            "meta": null
+          },
+          {
+            "title": "Use the current brand name",
+            "body": "The personal hub is Vatra. Use this name consistently.",
+            "meta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "slug": "02-logo-system",
+    "title": "Logo System",
+    "lead": "The wordmark is the logo. Plus Jakarta Sans, ExtraBold, tight tracking — and the period that only the parent carries.",
+    "sections": [
+      {
+        "heading": "The Wordmark",
+        "kind": "text",
+        "note": null,
+        "items": [
+          "Plus Jakarta Sans · 800 ExtraBold · tracking -0.045em · ink on dark.",
+          "On light surfaces (Ferma, John Adrian light): dark ink #0F172A, ember period stays.",
+          "↓ Download outlined SVG assets (font-independent): assets/logo/ — dark · light · mono · white + sub-brand wordmarks."
+        ]
+      },
+      {
+        "heading": "The Period — Signature",
+        "kind": "cards",
+        "note": null,
+        "items": [
+          {
+            "title": "The period is part of the brand.",
+            "body": "It signals finality, precision, completeness — and it is always ember. Only Culterio. carries it. Sub-brands never do: it's \"Ferma\", not \"Ferma.\" Never render \"Culterio\" without it in official contexts.",
+            "meta": null
+          }
+        ]
+      },
+      {
+        "heading": "Clear Space",
+        "kind": "text",
+        "note": null,
+        "items": [
+          "Minimum clear space = 1× the wordmark's cap height on all sides. Nothing enters this zone."
+        ]
+      },
+      {
+        "heading": "Minimum Sizes",
+        "kind": "scale",
+        "note": null,
+        "items": [
+          {
+            "label": "min digital",
+            "value": "16px",
+            "sample": "Culterio."
+          },
+          {
+            "label": "comfortable",
+            "value": "24px+",
+            "sample": "Culterio."
+          },
+          {
+            "label": "hero / display",
+            "value": null,
+            "sample": "Culterio."
+          }
+        ]
+      },
+      {
+        "heading": "Sub-brand Wordmarks",
+        "kind": "cards",
+        "note": "Same wordmark treatment, each in its own accent. No period — that belongs to the parent.",
+        "items": [
+          {
+            "title": "Vatra",
+            "body": null,
+            "meta": "cobalt"
+          },
+          {
+            "title": "Cuget Pro",
+            "body": null,
+            "meta": "violet"
+          },
+          {
+            "title": "Ferma",
+            "body": null,
+            "meta": "forest"
+          },
+          {
+            "title": "Studio",
+            "body": null,
+            "meta": "forest"
+          },
+          {
+            "title": "John Adrian",
+            "body": null,
+            "meta": "cobalt + ember"
+          },
+          {
+            "title": "Git",
+            "body": null,
+            "meta": "Use the public product name consistently."
+          }
+        ]
+      },
+      {
+        "heading": "Misuse — Never",
+        "kind": "list",
+        "note": null,
+        "items": [
+          {
+            "title": "stretch or distort",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "rotate or skew",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "add shadow / glow",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "gradient fill",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "recolor the period",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "substitute the font",
+            "body": null,
+            "meta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "slug": "03-color-system",
+    "title": "Color System",
+    "lead": "A dark canvas and a blue-led master palette. Each brand overrides one signature accent; agriculturals keep green.",
+    "sections": [
+      {
+        "heading": "Surfaces — the dark canvas",
+        "kind": "swatches",
+        "note": null,
+        "items": [
+          {
+            "hex": "#0B1220",
+            "name": "Canvas",
+            "role": null
+          },
+          {
+            "hex": "#0F172A",
+            "name": "Surface / card",
+            "role": null
+          },
+          {
+            "hex": "#1E293B",
+            "name": "Sunken",
+            "role": null
+          },
+          {
+            "hex": "#F8FAFC",
+            "name": "Ink",
+            "role": null
+          },
+          {
+            "hex": "#94A3B8",
+            "name": "Muted",
+            "role": null
+          },
+          {
+            "hex": "#FAF6EF",
+            "name": "Cream (Ferma / JA light)",
+            "role": null
+          }
+        ]
+      },
+      {
+        "heading": "Master ramps",
+        "kind": "cards",
+        "note": null,
+        "items": [
+          {
+            "title": "Cobalt",
+            "body": "brand blue — Vatra, John Adrian, structure",
+            "meta": null,
+            "steps": [
+              {
+                "step": "50",
+                "hex": "#EBF2FF"
+              },
+              {
+                "step": "200",
+                "hex": "#ADC9FF"
+              },
+              {
+                "step": "400",
+                "hex": "#5B9DFF"
+              },
+              {
+                "step": "500",
+                "hex": "#004494"
+              },
+              {
+                "step": "600",
+                "hex": "#003A78"
+              },
+              {
+                "step": "700",
+                "hex": "#002D5E"
+              }
+            ]
+          },
+          {
+            "title": "Slate",
+            "body": "ink + neutral scale",
+            "meta": null,
+            "steps": [
+              {
+                "step": "50",
+                "hex": "#F8FAFC"
+              },
+              {
+                "step": "200",
+                "hex": "#E2E8F0"
+              },
+              {
+                "step": "400",
+                "hex": "#94A3B8"
+              },
+              {
+                "step": "600",
+                "hex": "#475569"
+              },
+              {
+                "step": "800",
+                "hex": "#1E293B"
+              },
+              {
+                "step": "900",
+                "hex": "#0F172A"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Signature accents — one per brand",
+        "kind": "swatches",
+        "note": null,
+        "items": [
+          {
+            "hex": "#F97316",
+            "name": "Ember",
+            "role": "Culterio. signature + warm"
+          },
+          {
+            "hex": "#004494",
+            "name": "Cobalt",
+            "role": "Vatra · John Adrian"
+          },
+          {
+            "hex": "#8B5CF6",
+            "name": "Violet",
+            "role": "Cuget Pro"
+          },
+          {
+            "hex": "#2D5016",
+            "name": "Forest",
+            "role": "Ferma · Studio (agri)"
+          },
+          {
+            "hex": "#D4A017",
+            "name": "Gold",
+            "role": "Ferma · Studio warm"
+          },
+          {
+            "hex": "#06B6D4",
+            "name": "Cyan",
+            "role": "Secondary / data"
+          }
+        ]
+      },
+      {
+        "heading": "Status — universal, all brands",
+        "kind": "swatches",
+        "note": null,
+        "items": [
+          {
+            "hex": "#10B981",
+            "name": "Success",
+            "role": "Online, live, confirmed"
+          },
+          {
+            "hex": "#F59E0B",
+            "name": "Warning",
+            "role": "Attention needed"
+          },
+          {
+            "hex": "#EF4444",
+            "name": "Error",
+            "role": "Broken, blocked, critical"
+          }
+        ]
+      },
+      {
+        "heading": "On-dark legibility",
+        "kind": "list",
+        "note": "Rule: dark accents (cobalt, forest) keep their true color for tints & bars, but shift to the lighter -400 / -300 variant for names and text on the dark canvas.",
+        "items": [
+          {
+            "title": "Cobalt 500",
+            "body": "#004494 · too dark on canvas — avoid for text",
+            "meta": null
+          },
+          {
+            "title": "Cobalt 400",
+            "body": "#5B9DFF · use for names & text on dark ✓",
+            "meta": null
+          },
+          {
+            "title": "Forest 700",
+            "body": "#2D5016 · fine on light, too dark on canvas",
+            "meta": null
+          },
+          {
+            "title": "Forest 300",
+            "body": "#7FB985 · use for names on dark ✓",
+            "meta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "slug": "04-typography",
+    "title": "Typography",
+    "lead": "Two families, the whole ecosystem. Plus Jakarta Sans for everything human, JetBrains Mono for everything machine.",
+    "sections": [
+      {
+        "heading": "The 2-Font System",
+        "kind": "cards",
+        "note": "The whole ecosystem shares Plus Jakarta Sans. No third family without re-ratifying BRAND_RULES.",
+        "items": [
+          {
+            "title": "Plus Jakarta Sans",
+            "body": "Display · headings · body — universal",
+            "meta": "weights 400–800",
+            "sample": "Bold, big, geometric."
+          },
+          {
+            "title": "JetBrains Mono",
+            "body": "Code · data · terminal — locked",
+            "meta": "weights 400–700 · every brand",
+            "sample": "$ status --all ⎿ ok"
+          }
+        ]
+      },
+      {
+        "heading": "Type Scale",
+        "kind": "scale",
+        "note": null,
+        "items": [
+          {
+            "label": "7xl",
+            "value": "96px",
+            "sample": "Blueprint"
+          },
+          {
+            "label": "5xl",
+            "value": "56px",
+            "sample": "Bold. Big."
+          },
+          {
+            "label": "4xl",
+            "value": "44px",
+            "sample": "Headline"
+          },
+          {
+            "label": "3xl",
+            "value": "32px",
+            "sample": "Section title"
+          },
+          {
+            "label": "2xl",
+            "value": "24px",
+            "sample": "Sub-heading"
+          },
+          {
+            "label": "lg",
+            "value": "18px",
+            "sample": "Lead paragraph"
+          },
+          {
+            "label": "base",
+            "value": "16px",
+            "sample": "Body text — the default reading size."
+          },
+          {
+            "label": "sm",
+            "value": "14px",
+            "sample": "Secondary / captions"
+          },
+          {
+            "label": "xs",
+            "value": "12px",
+            "sample": "Labels · minimum body"
+          }
+        ]
+      },
+      {
+        "heading": "Weights",
+        "kind": "scale",
+        "note": "Headlines & wordmarks: 800. UI & headings: 600–700. Body: 400–500.",
+        "items": [
+          {
+            "label": "400 Regular",
+            "value": null,
+            "sample": "Aa"
+          },
+          {
+            "label": "500 Medium",
+            "value": null,
+            "sample": "Aa"
+          },
+          {
+            "label": "600 SemiBold",
+            "value": null,
+            "sample": "Aa"
+          },
+          {
+            "label": "700 Bold",
+            "value": null,
+            "sample": "Aa"
+          },
+          {
+            "label": "800 ExtraBold",
+            "value": null,
+            "sample": "Aa"
+          }
+        ]
+      },
+      {
+        "heading": "Data & Code — JetBrains Mono",
+        "kind": "code",
+        "note": "Prompts $ > ⎿, tabular numbers, code and data always in mono.",
+        "items": [
+          "const type = {\n  display: \"Plus Jakarta Sans\",\n  mono: \"JetBrains Mono\",\n  families: 2, // the whole system\n  maxPerPage: 2,\n};"
+        ]
+      },
+      {
+        "heading": "Retired in v3.0",
+        "kind": "list",
+        "note": "Everything collapsed into the 2-font system:\nExceptions (sanctioned, §4 BRAND_RULES): John Adrian's site may use Geist for display as a personal flourish — Plus Jakarta Sans remains its body. Ferma uses Manrope (headings) + Inter (body) — the Calm Precision system ratified against a consuming app, 2026-07-16. Plus Jakarta Sans stays the ecosystem default.",
+        "items": [
+          {
+            "title": "Syne",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "Manrope",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "Inter",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "Fraunces",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "Sora",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "DM Sans",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "Playfair Display",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "Cormorant Garamond",
+            "body": null,
+            "meta": null
+          },
+          {
+            "title": "IBM Plex Mono",
+            "body": null,
+            "meta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "slug": "05-voice-tone",
+    "title": "Voice & Tone",
+    "lead": "One family, distinct voices. Each brand speaks differently — and the voices must not bleed into each other.",
+    "sections": [
+      {
+        "heading": "Per-brand voice",
+        "kind": "cards",
+        "note": "Use the public product name consistently.",
+        "items": [
+          {
+            "title": "Culterio.",
+            "body": "Technical, precise, confident. Builds tools. Ships.",
+            "meta": "We build."
+          },
+          {
+            "title": "Vatra",
+            "body": "Warm, personal, intimate. A digital home.",
+            "meta": "Your digital hearth."
+          },
+          {
+            "title": "Cuget Pro",
+            "body": "Sharp, memory-first, quietly intelligent.",
+            "meta": "It remembers, so you don't have to."
+          },
+          {
+            "title": "Ferma",
+            "body": "Calm, knowledgeable, agricultural. Respects the land.",
+            "meta": "Your land, understood."
+          },
+          {
+            "title": "Studio",
+            "body": "Developer-focused, tool-oriented. Sharp.",
+            "meta": "Your workshop."
+          },
+          {
+            "title": "John Adrian",
+            "body": "Thoughtful, research-driven, design-focused. Human.",
+            "meta": "Building tools for the land and the mind."
+          }
+        ]
+      },
+      {
+        "heading": "Writing principles",
+        "kind": "list",
+        "note": null,
+        "items": [
+          {
+            "title": "Caveman rule",
+            "body": "Short. Dense. Zero filler. If a word can go without losing meaning — cut it.",
+            "meta": null
+          },
+          {
+            "title": "Direct, not clever",
+            "body": "Say the thing. No marketing fog, no hype adjectives. Confidence comes from clarity, not volume.",
+            "meta": null
+          },
+          {
+            "title": "Show, then tell",
+            "body": "Lead with the result or the data. Explanation follows only if it earns its place.",
+            "meta": null
+          },
+          {
+            "title": "Romanian is welcome",
+            "body": "Mixed RO/EN is native to the ecosystem. Ferma and Vatra especially speak Romanian to Romanian users.",
+            "meta": null
+          },
+          {
+            "title": "Never bleed voices",
+            "body": "Ferma's calm doesn't belong on Studio. Cuget Pro's sharpness doesn't belong on Vatra. Each surface, one voice.",
+            "meta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "slug": "06-motion-principles",
+    "title": "Motion",
+    "lead": "Motion is functional. It confirms an action, guides the eye, or reveals state. Nothing animates just to look alive.",
+    "sections": [
+      {
+        "heading": "Durations",
+        "kind": "scale",
+        "note": "Hovers & toggles: fast–normal. Page transitions: slow–slower. Splash only on load.",
+        "items": [
+          {
+            "label": "instant",
+            "value": "50ms",
+            "sample": null
+          },
+          {
+            "label": "fast",
+            "value": "100ms",
+            "sample": null
+          },
+          {
+            "label": "normal",
+            "value": "150ms",
+            "sample": null
+          },
+          {
+            "label": "slow",
+            "value": "250ms",
+            "sample": null
+          },
+          {
+            "label": "slower",
+            "value": "400ms",
+            "sample": null
+          },
+          {
+            "label": "splash",
+            "value": "1500ms",
+            "sample": null
+          }
+        ]
+      },
+      {
+        "heading": "Easing",
+        "kind": "scale",
+        "note": "Default for most UI. Spring for entrances & lifts. Bounce sparingly, playful moments only.",
+        "items": [
+          {
+            "label": "Default",
+            "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+            "sample": null
+          },
+          {
+            "label": "Spring",
+            "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+            "sample": null
+          },
+          {
+            "label": "Magnetic",
+            "value": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+            "sample": null
+          },
+          {
+            "label": "Bounce",
+            "value": "cubic-bezier(0.68, -0.55, 0.27, 1.55)",
+            "sample": null
+          }
+        ]
+      },
+      {
+        "heading": "Principles",
+        "kind": "list",
+        "note": null,
+        "items": [
+          {
+            "title": "Confirm, don't decorate",
+            "body": "Every animation answers a question: did it work, where did it go, what changed. If it answers nothing, remove it.",
+            "meta": null
+          },
+          {
+            "title": "The cursor listens",
+            "body": "A blinking cursor says the system is listening. A status-dot glow says a service is alive. Motion communicates state.",
+            "meta": null
+          },
+          {
+            "title": "Lift on hover",
+            "body": "Cards lift 2–4px with the spring curve. Subtle, physical, responsive — never a jump.",
+            "meta": null
+          },
+          {
+            "title": "Never animate the logo",
+            "body": "The wordmark holds still. The only motion the mark allows is the period, and only where it already lives.",
+            "meta": null
+          },
+          {
+            "title": "Respect reduced motion",
+            "body": "Honour prefers-reduced-motion. Animations become instant; nothing essential depends on movement.",
+            "meta": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "slug": "07-do-dont",
+    "title": "Do's & Don'ts",
+    "lead": "The forbidden list, made visual. Each don't has a do. Break one and you re-ratify BRAND_RULES.",
+    "sections": [
+      {
+        "heading": "Side by side",
+        "kind": "pairs",
+        "note": null,
+        "items": [
+          {
+            "do": "Use Plus Jakarta Sans + JetBrains Mono. Two families, everywhere.",
+            "dont": "Introduce a third font. No Syne, Manrope, Inter, Fraunces in new work."
+          },
+          {
+            "do": "One signature accent per surface. Ember, cobalt, violet, or forest.",
+            "dont": "Mix two brands' accents on one page — e.g. violet on a Vatra screen."
+          },
+          {
+            "do": "Keep Ferma & Studio green. Agricultural brands, agricultural palette.",
+            "dont": "Put blue on the agriculturals, or green on the blue/violet brands."
+          },
+          {
+            "do": "Write Culterio. with the ember period. Only the parent.",
+            "dont": "Drop the period, recolor it, or add it to a sub-brand (Ferma.)."
+          },
+          {
+            "do": "Functional 1px hairline dividers where content must separate.",
+            "dont": "Add decorative borders, aesthetic shadows, or gradients on the master."
+          },
+          {
+            "do": "Left-align body text. Sizes ≥ 12px body, ≥ 10px labels.",
+            "dont": "Center-align paragraphs or go below the minimum sizes."
+          },
+          {
+            "do": "SVG illustrations, data viz, or real photography.",
+            "dont": "Use stock photos. Ever. And never animate or distort the logo."
+          }
+        ]
+      }
+    ]
+  }
+]

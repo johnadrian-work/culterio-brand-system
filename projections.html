@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projections — Web &amp; Print | Culterio. Brand System</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Culterio Blueprint applied — web and print projections: landing, dashboard, mobile app, business card, letterhead, social." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#5B9DFF;--ember:#F97316;--cobalt:#5B9DFF;--violet:#A78BFA;--green:#7FB985;--gold:#E8B84B;--success:#10B981;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:1080px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:56px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}.crumb-in .sep{color:var(--faint);}.crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:26px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{padding:72px 0 40px;border-bottom:1px solid var(--border);}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--acc);margin-bottom:20px;}
+    .h1{font-weight:800;font-size:clamp(40px,8vw,76px);line-height:0.95;letter-spacing:-0.04em;margin-bottom:20px;}
+    .lead{font-size:clamp(16px,2.2vw,20px);font-weight:500;color:var(--ink-2);max-width:54ch;}
+    .lead b{color:var(--ink);}
+
+    .cap{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:10px;}
+    .cap b{color:var(--ink-2);}
+
+    /* browser frame */
+    .browser{border-radius:14px;overflow:hidden;border:1px solid var(--border-2);box-shadow:0 30px 70px -30px rgba(0,0,0,.7);background:var(--card);}
+    .bbar{background:var(--sunken);padding:11px 14px;display:flex;align-items:center;gap:10px;}
+    .bdots{display:flex;gap:6px;}.bdots span{width:11px;height:11px;border-radius:50%;}
+    .bdots .r{background:#EF4444;}.bdots .y{background:#F59E0B;}.bdots .g{background:#10B981;}
+    .burl{flex:1;background:var(--bg);border-radius:7px;padding:6px 12px;font-family:var(--mono);font-size:11.5px;color:var(--muted);display:flex;align-items:center;gap:7px;}
+    .burl::before{content:'🔒';font-size:10px;opacity:.7;}
+    .screen{padding:40px 34px;min-height:230px;}
+
+    /* landing mock */
+    .m-land{background:var(--bg);}
+    .m-land .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px;}
+    .m-land .logo{font-weight:800;font-size:18px;letter-spacing:-.03em;}.m-land .logo .pd{color:var(--ember);}
+    .m-land .navlinks{display:flex;gap:18px;font-family:var(--mono);font-size:11px;color:var(--muted);}
+    .m-land h2{font-weight:800;font-size:clamp(30px,5vw,52px);letter-spacing:-.04em;line-height:.98;margin-bottom:16px;}
+    .m-land h2 .em{color:var(--ember);}
+    .m-land p{color:var(--ink-2);max-width:42ch;margin-bottom:22px;font-size:15px;}
+    .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:12px 22px;border-radius:9999px;}
+    .btn.pri{background:var(--ember);color:#0B1220;}
+    .btn.sec{border:1px solid var(--border-2);color:var(--ink);margin-left:8px;}
+
+    /* dashboard mock */
+    .m-dash{background:var(--bg);}
+    .m-dash .dh{font-weight:800;font-size:22px;letter-spacing:-.03em;margin-bottom:4px;}
+    .m-dash .dh .c{color:var(--cobalt);}
+    .m-dash .dsub{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--subtle);margin-bottom:20px;}
+    .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    @media(max-width:560px){.dgrid{grid-template-columns:1fr;}}
+    .dcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;border-left:4px solid var(--dc);}
+    .dcard .st{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--success);margin-bottom:7px;}
+    .dcard .st .d{width:6px;height:6px;border-radius:50%;background:var(--success);}
+    .dcard .nm{font-weight:800;font-size:19px;letter-spacing:-.03em;color:var(--dc);}
+    .dcard .mt{font-size:11.5px;color:var(--muted);margin-top:3px;}
+
+    /* phone frame */
+    .phone{width:250px;margin:0 auto;border-radius:34px;border:2px solid var(--border-2);background:#000;padding:8px;box-shadow:0 30px 70px -28px rgba(0,0,0,.75);}
+    .phone .pscreen{border-radius:26px;overflow:hidden;background:#F9F9F6;min-height:420px;}
+    .m-ferma{color:#1A1C1B;font-family:var(--font);}
+    .m-ferma .top{background:#2D5016;color:#fff;padding:16px 16px 20px;}
+    .m-ferma .top .fl{font-weight:800;font-size:16px;letter-spacing:-.02em;}
+    .m-ferma .top .fs{font-size:11px;opacity:.85;margin-top:2px;}
+    .m-ferma .body{padding:14px;}
+    .fcardm{background:#fff;border:1px solid #E5E5E2;border-radius:12px;padding:13px 14px;margin-bottom:10px;}
+    .fcardm .r1{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+    .fcardm .pn{font-weight:700;font-size:14px;}
+    .fcardm .badge{font-family:var(--mono);font-size:9px;font-weight:700;padding:3px 8px;border-radius:6px;background:#E2F0E3;color:#2D5016;}
+    .fcardm .meta{font-size:11px;color:#727970;}
+    .fcardm .bar{height:6px;border-radius:4px;background:#EEEEEB;margin-top:9px;overflow:hidden;}
+    .fcardm .bar i{display:block;height:100%;background:#22C55E;}
+
+    /* print studio */
+    .studio{background:#141C2B;border:1px solid var(--border);border-radius:16px;padding:44px 30px;display:flex;flex-wrap:wrap;gap:26px;justify-content:center;align-items:flex-start;}
+
+    /* business card */
+    .biz{width:320px;height:190px;border-radius:14px;box-shadow:0 20px 45px -18px rgba(0,0,0,.6);overflow:hidden;font-family:var(--font);}
+    .biz.front{background:#FAF6EF;color:#0F172A;padding:22px 22px;display:flex;flex-direction:column;justify-content:space-between;}
+    .biz.front .nm{font-family:'Plus Jakarta Sans';font-weight:800;font-size:26px;letter-spacing:-.03em;}
+    .biz.front .nm .d{color:var(--ember);}
+    .biz.front .rl{font-size:12px;color:#475569;margin-top:2px;}
+    .biz.front .ft{display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--mono);font-size:11px;color:#334155;}
+    .biz.front .ft .dot{width:22px;height:5px;border-radius:9999px;background:#004494;position:relative;}
+    .biz.front .ft .dot::after{content:'';position:absolute;right:-9px;top:0;width:5px;height:5px;border-radius:50%;background:var(--ember);}
+    .biz.back{background:#0B1220;color:#F8FAFC;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;}
+    .biz.back .bnm{font-weight:800;font-size:22px;letter-spacing:-.03em;color:#5B9DFF;}
+    .biz.back .tag{font-size:11.5px;color:#94A3B8;}
+
+    /* letterhead */
+    .letter{width:300px;background:#fff;border-radius:8px;box-shadow:0 20px 45px -18px rgba(0,0,0,.6);overflow:hidden;aspect-ratio:1/1.414;padding:22px 22px;display:flex;flex-direction:column;color:#0F172A;font-family:var(--font);}
+    .letter .lh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #0F172A;padding-bottom:12px;}
+    .letter .lh .lg{font-weight:800;font-size:20px;letter-spacing:-.03em;}.letter .lh .lg .d{color:var(--ember);}
+    .letter .lh .co{font-family:var(--mono);font-size:8.5px;color:#64748B;text-align:right;line-height:1.5;}
+    .letter .lines{margin-top:20px;display:flex;flex-direction:column;gap:8px;flex:1;}
+    .letter .lines i{height:6px;border-radius:3px;background:#EEF2F6;}
+    .letter .lines i:nth-child(1){width:60%;background:#E2E8F0;}
+    .letter .lines i:nth-child(6){width:40%;}
+    .letter .lf{font-family:var(--mono);font-size:8px;color:#94A3B8;border-top:1px solid #E2E8F0;padding-top:8px;}
+
+    /* social / sticker */
+    .social{width:230px;height:230px;border-radius:16px;box-shadow:0 20px 45px -18px rgba(0,0,0,.6);background:#0B1220;color:#F8FAFC;display:flex;flex-direction:column;justify-content:space-between;padding:24px;font-family:var(--font);}
+    .social .tag2{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);}
+    .social .big{font-weight:800;font-size:26px;letter-spacing:-.03em;line-height:1.05;}
+    .social .big .v{color:var(--violet);}
+    .social .foot2{font-family:var(--mono);font-size:10px;color:#94A3B8;}
+
+    .pcap{font-family:var(--mono);font-size:10.5px;color:var(--muted);text-align:center;margin-top:12px;letter-spacing:.04em;}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}.fnav a:hover{color:var(--acc);}
+    @media(max-width:700px){section{padding:44px 0;}.screen{padding:26px 20px;}}
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in"><span style="color:var(--acc)">$</span><a href="index.html">brand-system</a><span class="sep">/</span><span class="cur">projections</span></div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Projections</p>
+      <h1 class="h1">Blueprint, applied.</h1>
+      <p class="lead">How the system <b>projects</b> onto real surfaces — web and print. Same skeleton, each brand its accent. Mockups, live in the browser.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <!-- WEB -->
+    <section>
+      <p class="slabel">Web — Landing (Culterio.)</p>
+      <div class="browser">
+        <div class="bbar"><div class="bdots"><span class="r"></span><span class="y"></span><span class="g"></span></div><div class="burl">culterio.com</div></div>
+        <div class="screen m-land">
+          <div class="nav"><div class="logo">Culterio<span class="pd">.</span></div><div class="navlinks"><span>Products</span><span>Ecosystem</span><span>About</span></div></div>
+          <h2>Tools for the<br>land and the <span class="em">mind.</span></h2>
+          <p>One ecosystem — farm management, AI memory, personal tooling. Built to ship.</p>
+          <div><a class="btn pri">Explore →</a><a class="btn sec">Brandbook</a></div>
+        </div>
+      </div>
+      <p class="cap"><b>Culterio.</b> landing — dark canvas, ember signature, Plus Jakarta 800.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Web — Dashboard (Vatra)</p>
+      <div class="browser">
+        <div class="bbar"><div class="bdots"><span class="r"></span><span class="y"></span><span class="g"></span></div><div class="burl">example.invalid</div></div>
+        <div class="screen m-dash">
+          <div class="dh">Bună ziua, <span class="c">John</span>.</div>
+          <div class="dsub">Pulsul ecosistemului · 6 produse</div>
+          <div class="dgrid">
+            <div class="dcard" style="--dc:#5B9DFF"><div class="st"><span class="d"></span>Live</div><div class="nm">Vatra</div><div class="mt">47k calls/d · 99% uptime</div></div>
+            <div class="dcard" style="--dc:#A78BFA"><div class="st"><span class="d"></span>Live</div><div class="nm">Cuget Pro</div><div class="mt">2 233 memories</div></div>
+            <div class="dcard" style="--dc:#7FB985"><div class="st"><span class="d"></span>Dev</div><div class="nm">Ferma</div><div class="mt">128 parcele</div></div>
+            <div class="dcard" style="--dc:#F97316"><div class="st"><span class="d"></span>Live</div><div class="nm">Culterio.</div><div class="mt">10 produse</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="cap"><b>Vatra</b> dashboard — cobalt, split product cards, each product in its accent.</p>
+    </section>
+
+    <section>
+      <p class="slabel">Web — Mobile App (Ferma)</p>
+      <div class="phone">
+        <div class="pscreen m-ferma">
+          <div class="top"><div class="fl">Ferma</div><div class="fs">Câmpul Nord · 128 parcele</div></div>
+          <div class="body">
+            <div class="fcardm"><div class="r1"><span class="pn">Parcela A-12</span><span class="badge">în creștere</span></div><div class="meta">Grâu · 14.2 ha · BBCH 31</div><div class="bar"><i style="width:62%"></i></div></div>
+            <div class="fcardm"><div class="r1"><span class="pn">Parcela B-07</span><span class="badge" style="background:#FCEEE0;color:#A87D12">semănat</span></div><div class="meta">Porumb · 22.8 ha · BBCH 09</div><div class="bar"><i style="width:18%;background:#D4A017"></i></div></div>
+            <div class="fcardm"><div class="r1"><span class="pn">Parcela C-03</span><span class="badge">înflorire</span></div><div class="meta">Floarea-soarelui · 9.6 ha</div><div class="bar"><i style="width:80%;background:#10B981"></i></div></div>
+          </div>
+        </div>
+      </div>
+      <p class="cap">Ferma — the light exception. Forest green + gold, daylight UI for the field.</p>
+    </section>
+
+    <!-- PRINT -->
+    <section>
+      <p class="slabel">Print — Business Card (John Adrian)</p>
+      <div class="studio">
+        <div>
+          <div class="biz front">
+            <div><div class="nm">John Adrian<span class="d">.</span></div><div class="rl">Product Designer &amp; Agri-Tech Founder</div></div>
+            <div class="ft"><span>johnadrian.work</span><span class="dot"></span></div>
+          </div>
+          <div class="pcap">front · cream · cobalt + ember</div>
+        </div>
+        <div>
+          <div class="biz back"><div class="bnm">John Adrian</div><div class="tag">Building tools for the land and the mind.</div></div>
+          <div class="pcap">back · dark · cobalt name</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Print — Letterhead &amp; Social</p>
+      <div class="studio">
+        <div>
+          <div class="letter">
+            <div class="lh"><div class="lg">Culterio<span class="d">.</span></div><div class="co">culterio.com<br>[contact details]<br>România</div></div>
+            <div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="lf">Culterio. · Building tools for the land and the mind.</div>
+          </div>
+          <div class="pcap">A4 letterhead · Culterio. ember</div>
+        </div>
+        <div>
+          <div class="social">
+            <div class="tag2">Cuget Pro</div>
+            <div class="big">It <span class="v">remembers</span>, so you don't have to.</div>
+            <div class="foot2">example.invalid</div>
+          </div>
+          <div class="pcap">social / sticker · Cuget Pro violet</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026 · Projections (web + print)</div>
+      <nav class="fnav"><a href="index.html">← Brand Hub</a></nav>
+    </div>
+  </footer>
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;width:60px;height:60px;border-radius:9999px;cursor:pointer;background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}window.addEventListener('scroll',s,{passive:true});s();b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+
+</body>
+</html>

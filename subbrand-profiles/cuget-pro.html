@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuget Pro — Sub-brand Profile</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Brand profile for Cuget Pro — the AI memory product. Violet signature on the Blueprint dark canvas. " />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    :root{
+      --bg:#0B1220;--card:#0F172A;--sunken:#1E293B;--border:#1E293B;--border-2:#243244;
+      --ink:#F8FAFC;--ink-2:#E2E8F0;--muted:#94A3B8;--subtle:#64748B;--faint:#475569;
+      --acc:#A78BFA;          /* Cuget Pro signature — violet (on-dark) */
+      --acc-true:#8B5CF6;
+      --acc-soft:rgba(139,92,246,0.18);
+      --acc-glow:rgba(167,139,250,0.22);
+      --success:#10B981;--warning:#F59E0B;--error:#EF4444;
+      --cobalt:#5B9DFF;--cyan:#22D3EE;
+      --font:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --max:960px;
+    }
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;}
+    body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6;min-height:100vh;}
+    a{color:inherit;text-decoration:none;}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+    section{padding:56px 0;border-bottom:1px solid var(--border);}
+    section:last-of-type{border-bottom:none;}
+
+    .crumb{position:sticky;top:0;z-index:20;background:rgba(11,18,32,0.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .crumb-in{max-width:var(--max);margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);}
+    .crumb-in a:hover{color:var(--acc);}
+    .crumb-in .sep{color:var(--faint);}
+    .crumb-in .cur{color:var(--acc);}
+
+    .slabel{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--subtle);margin-bottom:28px;display:flex;align-items:center;gap:12px;}
+    .slabel::before{content:'//';color:var(--acc);}
+    .slabel::after{content:'';flex:1;height:1px;background:var(--border);}
+
+    .hero{position:relative;padding:80px 0 64px;text-align:center;border-bottom:1px solid var(--border);overflow:hidden;}
+    .hero-glow{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);width:640px;height:300px;background:radial-gradient(ellipse at center,var(--acc-soft) 0%,transparent 70%);pointer-events:none;}
+    .hero-in{position:relative;z-index:1;}
+    .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:24px;}
+    .eyebrow .p{color:var(--acc);margin-right:6px;}
+    .wordmark{font-weight:800;font-size:clamp(48px,10vw,104px);line-height:0.9;letter-spacing:-0.045em;margin-bottom:22px;color:var(--acc);}
+    .tagline{font-size:clamp(15px,2.4vw,20px);font-weight:500;color:var(--ink-2);margin-bottom:32px;}
+    .badges{display:inline-flex;gap:12px;flex-wrap:wrap;justify-content:center;}
+    .badge{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;color:var(--muted);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:6px 12px;}
+    .badge .d{width:6px;height:6px;border-radius:50%;background:var(--acc);}
+    .badge .d.g{background:var(--success);}
+
+    .idcard{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;}
+    .idhead{background:var(--sunken);padding:12px 18px;display:flex;align-items:center;gap:7px;border-bottom:1px solid var(--border);}
+    .cdot{width:11px;height:11px;border-radius:50%;}
+    .cdot.r{background:#EF4444;}.cdot.y{background:#F59E0B;}.cdot.g{background:#10B981;}
+    .idtitle{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:8px;}
+    .idrow{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:14px 18px;border-bottom:1px solid var(--border);}
+    .idrow:last-child{border-bottom:none;}
+    .idkey{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0.03em;}
+    .idval{font-size:14px;color:var(--ink);}
+    .idval .a{color:var(--acc);}
+    .idval .sm{display:block;margin-top:3px;font-size:12px;color:var(--muted);font-family:var(--mono);}
+
+    .swgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;}
+    .sw{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--card);}
+    .swc{height:78px;display:flex;align-items:flex-end;padding:9px 11px;}
+    .swhex{font-family:var(--mono);font-size:11px;font-weight:700;}
+    .swi{padding:10px 12px;}
+    .swn{font-size:13px;font-weight:700;color:var(--ink);}
+    .swr{font-size:11.5px;color:var(--muted);margin-top:1px;}
+
+    .tblocks{display:flex;flex-direction:column;gap:18px;}
+    .tblock{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:26px 24px;}
+    .tmeta{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;display:flex;align-items:center;gap:8px;}
+    .tmeta::after{content:'';flex:1;height:1px;background:var(--border);}
+    .tdisplay{font-weight:800;font-size:clamp(32px,5vw,50px);line-height:1;letter-spacing:-0.04em;margin-bottom:14px;color:var(--acc);}
+    .tspecs{display:flex;gap:22px;flex-wrap:wrap;font-family:var(--mono);font-size:11.5px;color:var(--muted);}
+    .tspecs span b{color:var(--ink-2);font-weight:600;}
+    .tmono{font-family:var(--mono);font-size:14px;color:var(--ink-2);line-height:1.7;}
+    .tmono .kw{color:var(--acc);font-weight:700;}.tmono .st{color:var(--success);}.tmono .cm{color:var(--faint);}.tmono .nu{color:var(--cobalt);}
+
+    .plist{display:flex;flex-direction:column;}
+    .princ{display:grid;grid-template-columns:52px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--border);}
+    .princ:last-child{border-bottom:none;}
+    .pnum{font-family:var(--mono);font-size:26px;font-weight:700;color:var(--faint);line-height:1;}
+    .ptitle{font-size:15px;font-weight:800;color:var(--acc);margin-bottom:6px;letter-spacing:-0.01em;}
+    .pdesc{font-size:13.5px;color:var(--ink-2);line-height:1.6;}
+    .pdesc .a{color:var(--acc);font-weight:600;}
+
+    .term{background:#070C15;border:1px solid var(--border);border-radius:12px;overflow:hidden;font-family:var(--mono);}
+    .tbar{background:var(--sunken);border-bottom:1px solid var(--border);padding:10px 16px;display:flex;align-items:center;gap:8px;}
+    .tdots{display:flex;gap:6px;margin-right:8px;}
+    .td{width:10px;height:10px;border-radius:50%;opacity:0.75;}
+    .td.r{background:#EF4444;}.td.y{background:#F59E0B;}.td.g{background:#10B981;}
+    .ttitle{font-size:11.5px;color:var(--muted);}
+    .tbody{padding:22px 22px 26px;font-size:13.5px;line-height:1.9;}
+    .tpl{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+    .tp{color:var(--acc);font-weight:700;}
+    .tc{color:var(--ink);}
+    .cursor{display:inline-block;width:8px;height:15px;background:var(--acc);margin-left:2px;animation:blink 1.1s step-end infinite;vertical-align:middle;}
+    @keyframes blink{0%,100%{opacity:0.9;}50%{opacity:0;}}
+    .to{color:var(--muted);}.to .g{color:var(--acc);}.to .ok{color:var(--success);}.to .n{color:var(--cobalt);}
+
+    footer{background:var(--card);border-top:1px solid var(--border);}
+    .foot{max-width:var(--max);margin:0 auto;padding:30px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+    .fbrand{font-weight:800;font-size:17px;color:var(--acc);}
+    .fmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);line-height:1.5;}
+    .fmeta .v{color:var(--acc);font-weight:600;}
+    .fnav{display:flex;gap:20px;font-family:var(--mono);font-size:12.5px;}
+    .fnav a{color:var(--muted);}
+    .fnav a:hover{color:var(--acc);}
+
+    @media(max-width:700px){
+      section{padding:44px 0;}
+      .idrow{grid-template-columns:1fr;gap:6px;}
+      .idkey{color:var(--acc);}
+      .foot{flex-direction:column;text-align:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="crumb">
+    <div class="crumb-in">
+      <span style="color:var(--acc)">$</span>
+      <a href="../index.html">brand-system</a><span class="sep">/</span>
+      <span>subbrand-profiles</span><span class="sep">/</span>
+      <span class="cur">cuget-pro</span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-in wrap">
+      <p class="eyebrow"><span class="p">$</span> cat subbrand-profiles/cuget-pro</p>
+      <h1 class="wordmark">Cuget Pro</h1>
+      <p class="tagline">It remembers, so you don't have to.</p>
+      <div class="badges">
+        <span class="badge"><span class="d g"></span>Live · Production</span>
+        <span class="badge"><span class="d"></span>AI Memory</span>
+        <span class="badge"><span class="d"></span>Persistent Recall</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section>
+      <p class="slabel">Identity Summary</p>
+      <div class="idcard">
+        <div class="idhead"><span class="cdot r"></span><span class="cdot y"></span><span class="cdot g"></span><span class="idtitle">cuget-pro.json</span></div>
+        <div class="idrow"><span class="idkey">Type</span><span class="idval">AI memory product <span style="color:var(--muted)">· persistent recall layer</span></span></div>
+        <div class="idrow"><span class="idkey">Domain</span><span class="idval"><span class="a">example.invalid</span></span></div>
+        <div class="idrow"><span class="idkey">Status</span><span class="idval">Live in production <span style="color:var(--muted)"></span></span></div>
+        <div class="idrow"><span class="idkey">Signature</span><span class="idval"><span class="a">Violet #8B5CF6</span> — memory / intelligence</span></div>
+        <div class="idrow"><span class="idkey">Naming</span><span class="idval">"Cuget Pro" — capital C + P.<span class="sm">never "cuget" / "Cuget" except in URL paths and code.</span></span></div>
+        <div class="idrow"><span class="idkey">Voice</span><span class="idval" style="font-style:italic;color:var(--ink-2)">Sharp, memory-first, quietly intelligent.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Visual Identity — Color</p>
+      <div class="swgrid">
+        <div class="sw"><div class="swc" style="background:#8B5CF6"><span class="swhex" style="color:rgba(255,255,255,0.85)">#8B5CF6</span></div><div class="swi"><div class="swn">Violet — Signature</div><div class="swr">Memory, intelligence, recall.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#A78BFA"><span class="swhex" style="color:rgba(0,0,0,0.55)">#A78BFA</span></div><div class="swi"><div class="swn">Violet Light</div><div class="swr">Names &amp; text on dark canvas.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#0B1220;border-bottom:1px solid var(--border)"><span class="swhex" style="color:var(--muted)">#0B1220</span></div><div class="swi"><div class="swn">Void — Canvas</div><div class="swr">The dark ground.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#5B9DFF"><span class="swhex" style="color:rgba(0,0,0,0.55)">#5B9DFF</span></div><div class="swi"><div class="swn">Cobalt — Secondary</div><div class="swr">Links, data accents.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#10B981"><span class="swhex" style="color:rgba(0,0,0,0.55)">#10B981</span></div><div class="swi"><div class="swn">Emerald — Success</div><div class="swr">Stored, confirmed, live.</div></div></div>
+        <div class="sw"><div class="swc" style="background:#F8FAFC"><span class="swhex" style="color:rgba(0,0,0,0.55)">#F8FAFC</span></div><div class="swi"><div class="swn">Ink — Text</div><div class="swr">Body copy, headings.</div></div></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Typography</p>
+      <div class="tblocks">
+        <div class="tblock">
+          <div class="tmeta">Display — Plus Jakarta Sans 800</div>
+          <div class="tdisplay">Cuget Pro</div>
+          <div class="tspecs"><span>Font: <b>Plus Jakarta Sans</b></span><span>Weight: <b>800 ExtraBold</b></span><span>Color: <b>Violet #A78BFA</b></span></div>
+        </div>
+        <div class="tblock">
+          <div class="tmeta">Data &amp; Code — JetBrains Mono</div>
+          <div class="tmono">
+            <span class="kw">const</span> cuget = {<br>
+            &nbsp;&nbsp;product: <span class="st">"Cuget Pro"</span>,<br>
+            &nbsp;&nbsp;accent: <span class="st">"#8B5CF6"</span>, <span class="cm">// violet</span><br>
+            &nbsp;&nbsp;memories: <span class="nu">2_233</span>,<br>
+            };
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Design Principles</p>
+      <div class="plist">
+        <div class="princ"><div class="pnum">01</div><div><div class="ptitle">Memory-first</div><div class="pdesc">The product IS recall. Everything visual serves the idea that nothing is forgotten — timelines, tiers, graphs. Data-dense, quietly intelligent.</div></div></div>
+        <div class="princ"><div class="pnum">03</div><div><div class="ptitle">Violet, one accent</div><div class="pdesc">Violet signals memory and intelligence — distinct from the cobalt parent, still in the cool family. One accent per surface; cobalt only as a quiet secondary for data.</div></div></div>
+        <div class="princ"><div class="pnum">04</div><div><div class="ptitle">Blueprint skeleton</div><div class="pdesc">Same font, same dark canvas, same structure as every Culterio surface. Cuget Pro is unmistakably part of the family — it just remembers.</div></div></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="slabel">Brand in Practice — Recall</p>
+      <div class="term">
+        <div class="tbar"><div class="tdots"><span class="td r"></span><span class="td y"></span><span class="td g"></span></div><span class="ttitle">cuget — recall — 80x24</span></div>
+        <div class="tbody">
+          <div class="tpl"><span class="tp">$</span><span class="tc">cuget recall "brand system decision"</span><span class="cursor"></span></div>
+          <div class="to">› searching <span class="n">2 233</span> memories…</div>
+          <div class="to">&nbsp;&nbsp;<span class="ok">●</span> hit · <span class="g">Blueprint v3.0</span> · 0.4s</div>
+          <div class="to">&nbsp;&nbsp;<span class="ok">●</span> hit · accents reconciled · 0.4s</div>
+          <div class="to">━ <span class="g">3 memories</span> · it remembered <span class="g">◆</span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <div class="foot">
+      <div class="fbrand">Cuget Pro</div>
+      <div class="fmeta"><span class="v">Brand System v3.0</span> — July 2026<br>Sub-brand Profile · Blueprint · under Culterio.</div>
+      <nav class="fnav"><a href="vatra.html">← Vatra</a><a href="ferma.html">Ferma →</a></nav>
+    </div>
+  </footer>
+
+
+  <!-- back-to-top -->
+  <button id="toTop" aria-label="Inapoi sus" title="Sus">&#8593;</button>
+  <style>
+    #toTop{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:90;
+      width:60px;height:60px;border-radius:9999px;cursor:pointer;
+      background:var(--card,#0F172A);color:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));
+      border:2px solid currentColor;font-size:28px;font-weight:800;line-height:1;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 30px -8px rgba(0,0,0,.45);
+      opacity:0;transform:translateY(16px);pointer-events:none;
+      transition:opacity .25s ease,transform .25s ease,background .2s ease,color .2s ease;}
+    #toTop.show{opacity:1;transform:none;pointer-events:auto;}
+    #toTop:hover{background:var(--acc,var(--blue,var(--cobalt,#5B9DFF)));color:#fff;transform:translateY(-3px);}
+    @media(max-width:600px){#toTop{width:54px;height:54px;font-size:24px;}}
+    @media(prefers-reduced-motion:reduce){#toTop{transition:opacity .2s;}}
+  </style>
+  <script>
+    (function(){var b=document.getElementById('toTop');if(!b)return;
+      function s(){b.classList.toggle('show',(window.scrollY||document.documentElement.scrollTop)>320);}
+      window.addEventListener('scroll',s,{passive:true});s();
+      b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();
+  </script>
+</body>
+</html>
